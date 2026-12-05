@@ -1,5 +1,10 @@
 # Contributing
 
+> **This repository is archived.** Contributions are closed. Please use
+> [COSYmanuals](https://github.com/cosylanguages/COSYmanuals) for manuals and
+> content, or [COSYplatform](https://github.com/cosylanguages/COSYplatform) for
+> the LMS.
+
 Thanks for helping improve COSYlanguages.
 
 ## Before you start

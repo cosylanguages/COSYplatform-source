@@ -1,5 +1,9 @@
 # Agent instructions for COSYplatform
 
+> **ARCHIVED — READ-ONLY.** This repository is retired. Do not implement changes,
+> open pull requests, or add content here. Active work lives in COSYmanuals and
+> COSYplatform. The notes below explain the historical layout only.
+
 ## Repo facts
 - COSYplatform is the content repository hosting interactive curriculums, course roadmaps, teacher guides, reference materials, student workbooks, and interactive lesson markup files.
 - Canonical curriculums live in `curriculums/{iso}/{track}/{LEVEL}.json`.
@@ -25,7 +29,7 @@ npm run check:cefr
 
 ## CEFR rules
 - Valid `level` values stored in data are `A1`, `A2`, `B1`, `B2`, `C1`, and `C2`.
-- There is **NO** `A1` level. The A1 band is stored as level `A1` with sublevel `"start"`.
+- There is no standalone beginner sub-level. The entry band is stored as level `A1` with sublevel `"start"`.
 - Valid `sublevel` values are `null`, `"start"`, and `"p"`.
 - Descriptor IDs must be lowercase (e.g. `in-conv-b1`, `lis-ov-a1s`).
 - `cefr/data/*.json` is generated: edit `cefr/CEFR_Universal_Master.md`, then run `python3 scripts/build-cefr-json.py` and commit both.

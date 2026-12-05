@@ -1,7 +1,7 @@
 {
   "name": "cosyplatform-content",
   "version": "1.0.0",
-  "description": "COSYplatform Content Repository",
+  "description": "[ARCHIVED] Retired COSYplatform content factory. Use COSYmanuals or COSYplatform.",
   "private": true,
   "scripts": {
     "validate": "node scripts/check-content-integrity.js && node scripts/validate-curriculums.js && node scripts/validate-lessons.js && node scripts/sync-manifest-status.js --check && npm run check:stats && npm run check:cefr && npm run check:contrast && npm run test:i18n && npm run test:founder && npm run test:classroom && npm run test:sso && npm run test:cms && npm run test:progress && node scripts/test-pages-build.js && node scripts/test-publish-labels.js && npm run smoke",

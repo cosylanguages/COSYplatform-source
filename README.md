@@ -1,6 +1,18 @@
 # COSYplatform Content Repository
 
-> **Deprecated repository.** This content source has moved to [COSYplatform](https://github.com/cosylanguages/COSYplatform). It is kept for historical reference and is scheduled for archiving. Please open issues and pull requests in COSYplatform.
+> **🚫 ARCHIVED — READ-ONLY**
+>
+> **This repository is retired and archived.** It was the content factory for the
+> old COSYplatform lesson pipeline. It no longer accepts issues, pull requests,
+> or commits.
+>
+> Do not start new work here. Active development lives in:
+>
+> - [COSYmanuals](https://github.com/cosylanguages/COSYmanuals) — open manuals and the current content pipeline
+> - [COSYplatform](https://github.com/cosylanguages/COSYplatform) — LMS, classroom and teacher tools
+> - [COSYstudio](https://github.com/cosylanguages/COSYstudio) — content-OS specification and shared packages
+>
+> The code and content remain available for historical reference only.
 
 Welcome to the **COSYplatform Content Repository**! This repository hosts all interactive curriculums, course roadmaps, teacher manuals, reference guides, student workbooks, and interactive lesson markup files used by the **CosyLanguages** teaching and learning platform.
 
