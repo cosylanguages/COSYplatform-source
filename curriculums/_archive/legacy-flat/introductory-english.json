@@ -3,9 +3,9 @@
   "title": "CosyLanguages Introductory Diagnostic Lessons",
   "language": "en",
   "totalLessons": 6,
-  "description": "Diagnostic 30-50 minute first onboarding lessons for A0-A1, A2, B1, B2, C1, and C2 levels to establish goals, interest profiling, learning style preferences, diagnostic speaking, and course recommendation.",
+  "description": "Diagnostic 30-50 minute first onboarding lessons for A1, A2, B1, B2, C1, and C2 levels to establish goals, interest profiling, learning style preferences, diagnostic speaking, and course recommendation.",
   "levels": [
-    { "id": "introductory-a0-a1", "level": "A0-A1", "title": "Introductory Lesson: Beginner / Elementary (A0-A1)" },
+    { "id": "introductory-a1", "level": "A1", "title": "Introductory Lesson: Beginner / Elementary (A1)" },
     { "id": "introductory-a2", "level": "A2", "title": "Introductory Lesson: Pre-Intermediate (A2)" },
     { "id": "introductory-b1", "level": "B1", "title": "Introductory Lesson: Intermediate (B1)" },
     { "id": "introductory-b2", "level": "B2", "title": "Introductory Lesson: Upper-Intermediate (B2)" },

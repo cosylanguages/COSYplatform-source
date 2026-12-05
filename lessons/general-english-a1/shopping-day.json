@@ -1,0 +1,200 @@
+{
+  "id": "shopping-day",
+  "title": "Shopping day",
+  "level": "A1",
+  "language": "en",
+  "defaultDuration": 50,
+  "defaultMode": "all",
+  "objectives": [
+    "inquire about prices with How much is it?",
+    "handle cash and card payment interactions"
+  ],
+  "links": {
+    "vocabulary": [
+      "buy",
+      "cost",
+      "pay",
+      "cash",
+      "card",
+      "price",
+      "shop"
+    ],
+    "grammar": [
+      {
+        "topic_id": "how-much-cost"
+      }
+    ],
+    "communication": [
+      {
+        "phrase_id": "en:general:shopping-basics:how-much-does-this-cost",
+        "manual_url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/shopping-basics.html"
+      }
+    ]
+  },
+  "slides": [
+    {
+      "id": "shopping-day-slide-1",
+      "title": "Warm-up & Overview",
+      "stage": "warm-up",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Greet student and introduce lesson objectives for Shopping day."
+        },
+        {
+          "type": "speech",
+          "content": "Welcome to today's lesson: Shopping day! Today we will practice how to inquire about prices with How much is it?."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Lesson Objectives for Shopping day:"
+        },
+        {
+          "type": "blockquote",
+          "content": "inquire about prices with How much is it?; handle cash and card payment interactions"
+        }
+      ]
+    },
+    {
+      "id": "shopping-day-slide-2",
+      "title": "Vocabulary & Input",
+      "stage": "input",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Introduce target vocabulary and key language structures using concept check questions."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Review key terms and target language below:"
+        },
+        {
+          "type": "blockquote",
+          "content": "Key terms: buy, cost, pay, cash, card, price"
+        }
+      ]
+    },
+    {
+      "id": "shopping-day-slide-3",
+      "title": "Controlled Practice",
+      "stage": "controlled-practice",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Check understanding through controlled choice exercise."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "What phrase asks for the price of an item?"
+        },
+        {
+          "type": "test",
+          "options": [
+            "How much does this cost?",
+            "What is your name?",
+            "Where are you going?"
+          ],
+          "answers": [
+            "How much does this cost?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shopping-day-slide-4",
+      "title": "Reading & Listening Skills",
+      "stage": "reading-listening",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Develop reading comprehension and listening skills."
+        },
+        {
+          "type": "tapescript",
+          "title": "Listening Tapescript",
+          "content": "How much is this book? It costs ten dollars. Can I pay by card?"
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Read the short passage below (recycling introduced vocabulary):"
+        },
+        {
+          "type": "blockquote",
+          "content": "Today is shopping day! How much does this cost? I want to buy it and pay with my card."
+        },
+        {
+          "type": "instruction",
+          "content": "Listening Task: Listen to your teacher / audio prompt and answer the comprehension question."
+        }
+      ]
+    },
+    {
+      "id": "shopping-day-slide-5",
+      "title": "Freer Speaking Practice",
+      "stage": "freer-practice",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Provide communicative speaking practice and personalized interaction."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Roleplay buying items at a store and making payments with cash or card."
+        }
+      ]
+    },
+    {
+      "id": "shopping-day-slide-6",
+      "title": "Cool-down & Summary",
+      "stage": "cool-down",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Review key corrections and confirm homework task."
+        },
+        {
+          "type": "speech",
+          "content": "Great work today! Remember to review target words in your mobile app before our next class."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Lesson Summary & Feedback:"
+        },
+        {
+          "type": "blockquote",
+          "content": "Today you practiced: inquire about prices with How much is it?, handle cash and card payment interactions."
+        }
+      ]
+    }
+  ]
+}

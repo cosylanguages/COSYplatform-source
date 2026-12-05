@@ -5,7 +5,7 @@ window.COSY_CURRICULUM_A1 = {
   "units": [
     {
       "unit": 0,
-      "title": "Unità 0: Primi passi (A0)",
+      "title": "Unità 0: Primi passi (A1)",
       "lessons": [
         {
           "lesson": 1,
@@ -95,7 +95,7 @@ window.COSY_CURRICULUM_A1 = {
       ],
       "num": 0,
       "id": "u0",
-      "label": "Unità 0: Primi passi (A0)",
+      "label": "Unità 0: Primi passi (A1)",
       "color": "#0000F6"
     },
     {

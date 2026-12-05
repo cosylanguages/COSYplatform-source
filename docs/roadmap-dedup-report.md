@@ -69,14 +69,14 @@ Below is the complete list of all 30 course+level groups, including file paths, 
   - `roadmaps/cinema-english-c2.json`
   - `roadmaps/curriculum-cinema-english-c2.json`
 
-### Group 7: General English A0 Beginner Roadmap
-- **Curriculum ID / Group Key:** `curriculum-english-a0`
+### Group 7: General English A1 Beginner Roadmap
+- **Curriculum ID / Group Key:** `curriculum-english-a1-foundations`
 - **MD5 Checksum:** `3de9f240d0ea1a6a38a1238966eecc22`
-- **Canonical Surviving File:** `roadmaps/general-en-a0.json`
+- **Canonical Surviving File:** `roadmaps/general-en-a1-foundations.json`
 - **Deleted Duplicate Files (3):**
-  - `roadmaps/curriculum-english-a0.json`
-  - `roadmaps/curriculum-general-english-a0.json`
-  - `roadmaps/general-english-a0.json`
+  - `roadmaps/curriculum-english-a1-foundations.json`
+  - `roadmaps/curriculum-general-english-a1.json`
+  - `roadmaps/general-english-a1.json`
 
 ### Group 8: General English A1 Elementary Roadmap
 - **Curriculum ID / Group Key:** `curriculum-english-a1`
@@ -118,13 +118,13 @@ Below is the complete list of all 30 course+level groups, including file paths, 
   - `roadmaps/curriculum-general-english-c1.json`
   - `roadmaps/general-english-c1.json`
 
-### Group 13: Grammar English A0 Beginner Roadmap
-- **Curriculum ID / Group Key:** `curriculum-grammar-english-a0`
+### Group 13: Grammar English A1 Beginner Roadmap
+- **Curriculum ID / Group Key:** `curriculum-grammar-english-a1-foundations`
 - **MD5 Checksum:** `f3b29fd89a71bf8adeb11e5b30ec285d`
-- **Canonical Surviving File:** `roadmaps/grammar-en-a0.json`
+- **Canonical Surviving File:** `roadmaps/grammar-en-a1-foundations.json`
 - **Deleted Duplicate Files (2):**
-  - `roadmaps/curriculum-grammar-english-a0.json`
-  - `roadmaps/grammar-english-a0.json`
+  - `roadmaps/curriculum-grammar-english-a1-foundations.json`
+  - `roadmaps/grammar-english-a1.json`
 
 ### Group 14: Grammar English A1 Elementary Roadmap
 - **Curriculum ID / Group Key:** `curriculum-grammar-english-a1`

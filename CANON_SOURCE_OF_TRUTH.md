@@ -6,7 +6,7 @@ This document outlines the canonical source of truth for platform data assets an
 
 ## Vocabulary Canon Authority
 
-**COSYdata** is the **sole writable master** source of truth for the A0–A1 English vocabulary canon (`vocabulary/en/a0_a1/*.json`, comprising 33 theme files, ~1700 entries, and utilizing the canonical entry ID scheme `en:<slug>:<form>`).
+**COSYdata** is the **sole writable master** source of truth for the A1 English vocabulary canon (`vocabulary/en/a1/*.json`, comprising 33 theme files, ~1700 entries, and utilizing the canonical entry ID scheme `en:<slug>:<form>`).
 
 All other repositories in the ecosystem consume vocabulary data as read-only mirrors:
 - **COSYlanguages** (Read-only mirror)

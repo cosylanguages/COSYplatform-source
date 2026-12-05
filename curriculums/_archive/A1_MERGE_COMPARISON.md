@@ -20,13 +20,13 @@ Two parallel curriculum files existed for the General English A1 level: `A1.json
 
 | Feature / Dimension | `A1.json` (Live) | `A1_v2.json` (Orphaned) | `A1_merged.json` (Proposed) |
 |---|---|---|---|
-| **Unit Structure** | 6 broad, tense-focused units (Unit 0: A0, Unit 1: Life, Unit 2: Past, Unit 3: Future, Unit 4: World, Unit 5: Mastery) | **10 thematic units** (Greetings, Countries, Family, Home, Daily Routine, Food, Work, City, Free Time, Past & Plans) | **10 thematic units** (adopted from `A1_v2.json`) |
+| **Unit Structure** | 6 broad, tense-focused units (Unit 0: A1, Unit 1: Life, Unit 2: Past, Unit 3: Future, Unit 4: World, Unit 5: Mastery) | **10 thematic units** (Greetings, Countries, Family, Home, Daily Routine, Food, Work, City, Free Time, Past & Plans) | **10 thematic units** (adopted from `A1_v2.json`) |
 | **Lesson Count** | 55 lessons | 50 lessons (5 lessons per unit) | **50 lessons** (5 lessons per unit) |
 | **Pedagogical Flow** | Mixed tense-based units; jumps between topics | **One clear theme per unit** (Vocab → Grammar → Application → Spoken → Exam) | **One clear theme per unit** with standardized 5-lesson rhythm |
 | **Vocabulary Coverage** | 445 unique vocabulary items | 124 unique items (Lessons 3–5 in all units had **0** items) | **480+ vocabulary items** (all 50 lessons fully populated) |
 | **Grammar Points** | 55 detailed grammar points (includes some A2/B1 spillover like 2nd conditional) | 19 concise grammar labels (Lessons 1 & 3–5 had empty arrays) | **50 calibrated A1 grammar points** (1 per lesson) |
 | **Teacher Notes Metadata** | Rich structured metadata (`code`, `pronunciation` with IPA/visuals, `cando`, `hw`) | Plain text description string (`desc: "..."`) | **Rich structured metadata** across all 50 lessons |
-| **CEFR Calibrated Target** | A0 to Pre-Intermediate (spills into A2/B1) | Standard A1 | **Strict Standard CEFR A1** |
+| **CEFR Calibrated Target** | A1 to Pre-Intermediate (spills into A2/B1) | Standard A1 | **Strict Standard CEFR A1** |
 
 ---
 

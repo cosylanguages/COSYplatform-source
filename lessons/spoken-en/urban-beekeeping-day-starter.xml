@@ -1,5 +1,5 @@
 <!-- source: https://raw.githubusercontent.com/cosylanguages/COSYevents/main/sessions/lets-celebrate/urban-beekeeping-day-starter.html -->
-<cosy-lesson id="urban-beekeeping-day-starter" level="A0" language="en" title="Urban Beekeeping Day" default-duration="50" default-mode="all">
+<cosy-lesson id="urban-beekeeping-day-starter" level="A1" language="en" title="Urban Beekeeping Day" default-duration="50" default-mode="all">
   <!-- SLIDE 1: Warm-up & Vocabulary Review -->
   <cosy-slide id="slide-1" stage="warm-up" duration="50" mode="all">
     <cosy-teacher-notes type="instruction">

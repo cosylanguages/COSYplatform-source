@@ -364,64 +364,64 @@
         },
         {
           "lesson": 27,
-          "title": "Ge A0 Pronouns to Be Positive",
-          "slug": "ge-a0-pronouns-to-be-positive",
+          "title": "Ge A1 Pronouns to Be Positive",
+          "slug": "ge-a1-pronouns-to-be-positive",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 28,
-          "title": "Ge A0 to Be Negative Forms",
-          "slug": "ge-a0-to-be-negative-forms",
+          "title": "Ge A1 to Be Negative Forms",
+          "slug": "ge-a1-to-be-negative-forms",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 29,
-          "title": "Ge A0 to Be Questions Short Answers",
-          "slug": "ge-a0-to-be-questions-short-answers",
+          "title": "Ge A1 to Be Questions Short Answers",
+          "slug": "ge-a1-to-be-questions-short-answers",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 30,
-          "title": "Ge A0 Article a an with Jobs",
-          "slug": "ge-a0-article-a-an-with-jobs",
+          "title": "Ge A1 Article a an with Jobs",
+          "slug": "ge-a1-article-a-an-with-jobs",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 31,
-          "title": "Ge A0 Possessive Adjectives",
-          "slug": "ge-a0-possessive-adjectives",
+          "title": "Ge A1 Possessive Adjectives",
+          "slug": "ge-a1-possessive-adjectives",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 32,
-          "title": "Ge A0 Numbers 1 12",
-          "slug": "ge-a0-numbers-1-12",
+          "title": "Ge A1 Numbers 1 12",
+          "slug": "ge-a1-numbers-1-12",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 33,
-          "title": "Ge A0 Plural Nouns",
-          "slug": "ge-a0-plural-nouns",
+          "title": "Ge A1 Plural Nouns",
+          "slug": "ge-a1-plural-nouns",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 34,
-          "title": "Ge A0 Can for Abilities",
-          "slug": "ge-a0-can-for-abilities",
+          "title": "Ge A1 Can for Abilities",
+          "slug": "ge-a1-can-for-abilities",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
@@ -651,24 +651,24 @@
         },
         {
           "lesson": 16,
-          "title": "Ge A0 Possessive S",
-          "slug": "ge-a0-possessive-s",
+          "title": "Ge A1 Possessive S",
+          "slug": "ge-a1-possessive-s",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 17,
-          "title": "Ge A0 Some Any No",
-          "slug": "ge-a0-some-any-no",
+          "title": "Ge A1 Some Any No",
+          "slug": "ge-a1-some-any-no",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 18,
-          "title": "Ge A0 Linkers and but Or",
-          "slug": "ge-a0-linkers-and-but-or",
+          "title": "Ge A1 Linkers and but Or",
+          "slug": "ge-a1-linkers-and-but-or",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
@@ -810,24 +810,24 @@
         },
         {
           "lesson": 7,
-          "title": "Have Got A0",
-          "slug": "have-got-a0",
+          "title": "Have Got A1",
+          "slug": "have-got-a1",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 8,
-          "title": "Articles a the A0",
-          "slug": "articles-a-the-a0",
+          "title": "Articles a the A1",
+          "slug": "articles-a-the-a1",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 9,
-          "title": "Degrees of Comparison A0",
-          "slug": "degrees-of-comparison-a0",
+          "title": "Degrees of Comparison A1",
+          "slug": "degrees-of-comparison-a1",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
@@ -1070,104 +1070,104 @@
         },
         {
           "lesson": 17,
-          "title": "Ge A0 Present Simple Positive",
-          "slug": "ge-a0-present-simple-positive",
+          "title": "Ge A1 Present Simple Positive",
+          "slug": "ge-a1-present-simple-positive",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 18,
-          "title": "Ge A0 Present Simple Negative",
-          "slug": "ge-a0-present-simple-negative",
+          "title": "Ge A1 Present Simple Negative",
+          "slug": "ge-a1-present-simple-negative",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 19,
-          "title": "Ge A0 Imperative",
-          "slug": "ge-a0-imperative",
+          "title": "Ge A1 Imperative",
+          "slug": "ge-a1-imperative",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 20,
-          "title": "Ge A0 Objective Pronouns",
-          "slug": "ge-a0-objective-pronouns",
+          "title": "Ge A1 Objective Pronouns",
+          "slug": "ge-a1-objective-pronouns",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 21,
-          "title": "Prepositions of Place A0",
-          "slug": "prepositions-of-place-a0",
+          "title": "Prepositions of Place A1",
+          "slug": "prepositions-of-place-a1",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 22,
-          "title": "Ge A0 There Is There Are",
-          "slug": "ge-a0-there-is-there-are",
+          "title": "Ge A1 There Is There Are",
+          "slug": "ge-a1-there-is-there-are",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 23,
-          "title": "Ge A0 Numbers Cardinal Large",
-          "slug": "ge-a0-numbers-cardinal-large",
+          "title": "Ge A1 Numbers Cardinal Large",
+          "slug": "ge-a1-numbers-cardinal-large",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 24,
-          "title": "Ge A0 Ordinal Numbers",
-          "slug": "ge-a0-ordinal-numbers",
+          "title": "Ge A1 Ordinal Numbers",
+          "slug": "ge-a1-ordinal-numbers",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 25,
-          "title": "Present Continuous A0",
-          "slug": "present-continuous-a0",
+          "title": "Present Continuous A1",
+          "slug": "present-continuous-a1",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 26,
-          "title": "Present Simple Vs Present Continuous A0",
-          "slug": "present-simple-vs-present-continuous-a0",
+          "title": "Present Simple Vs Present Continuous A1",
+          "slug": "present-simple-vs-present-continuous-a1",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 27,
-          "title": "Ge A0 Would Like to Verb",
-          "slug": "ge-a0-would-like-to-verb",
+          "title": "Ge A1 Would Like to Verb",
+          "slug": "ge-a1-would-like-to-verb",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 28,
-          "title": "Ge A0 Like Love Hate Ving",
-          "slug": "ge-a0-like-love-hate-ving",
+          "title": "Ge A1 Like Love Hate Ving",
+          "slug": "ge-a1-like-love-hate-ving",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 29,
-          "title": "Prepositions of Time A0",
-          "slug": "prepositions-of-time-a0",
+          "title": "Prepositions of Time A1",
+          "slug": "prepositions-of-time-a1",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
@@ -1456,24 +1456,24 @@
         },
         {
           "lesson": 12,
-          "title": "Ge A0 Present Simple Questions Answers",
-          "slug": "ge-a0-present-simple-questions-answers",
+          "title": "Ge A1 Present Simple Questions Answers",
+          "slug": "ge-a1-present-simple-questions-answers",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 13,
-          "title": "Ge A0 Word Order",
-          "slug": "ge-a0-word-order",
+          "title": "Ge A1 Word Order",
+          "slug": "ge-a1-word-order",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 14,
-          "title": "Uncountable Nouns A0",
-          "slug": "uncountable-nouns-a0",
+          "title": "Uncountable Nouns A1",
+          "slug": "uncountable-nouns-a1",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
@@ -1831,8 +1831,8 @@
         },
         {
           "lesson": 8,
-          "title": "Ge A0 Determiners This That These Those",
-          "slug": "ge-a0-determiners-this-that-these-those",
+          "title": "Ge A1 Determiners This That These Those",
+          "slug": "ge-a1-determiners-this-that-these-those",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
@@ -3087,8 +3087,8 @@
         },
         {
           "lesson": 13,
-          "title": "Ge A0 Adverbs of Frequency",
-          "slug": "ge-a0-adverbs-of-frequency",
+          "title": "Ge A1 Adverbs of Frequency",
+          "slug": "ge-a1-adverbs-of-frequency",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
@@ -3610,24 +3610,24 @@
         },
         {
           "lesson": 8,
-          "title": "Ge A0 to Be Past Forms",
-          "slug": "ge-a0-to-be-past-forms",
+          "title": "Ge A1 to Be Past Forms",
+          "slug": "ge-a1-to-be-past-forms",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 9,
-          "title": "Ge A0 Past Simple Regular Verbs",
-          "slug": "ge-a0-past-simple-regular-verbs",
+          "title": "Ge A1 Past Simple Regular Verbs",
+          "slug": "ge-a1-past-simple-regular-verbs",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 10,
-          "title": "Ge A0 Past Simple Irregular Verbs",
-          "slug": "ge-a0-past-simple-irregular-verbs",
+          "title": "Ge A1 Past Simple Irregular Verbs",
+          "slug": "ge-a1-past-simple-irregular-verbs",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
@@ -3774,7 +3774,7 @@
           "cando": "I can make simple predictions about cities, technology, or weather in the future.",
           "teacher_notes": "code: \"M18-L05\"\ncando: \"I can make simple predictions about cities, technology, or weather in the future.\"",
           "recycled": "Module 18 progression",
-          "slug": "future-simple-a0"
+          "slug": "future-simple-a1"
         },
         {
           "code": "M18-L06",
@@ -4511,40 +4511,40 @@
         },
         {
           "lesson": 10,
-          "title": "Ge A0 Comparative Degree",
-          "slug": "ge-a0-comparative-degree",
+          "title": "Ge A1 Comparative Degree",
+          "slug": "ge-a1-comparative-degree",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 11,
-          "title": "Ge A0 Superlative Degree",
-          "slug": "ge-a0-superlative-degree",
+          "title": "Ge A1 Superlative Degree",
+          "slug": "ge-a1-superlative-degree",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 12,
-          "title": "To Be Going to A0",
-          "slug": "to-be-going-to-a0",
+          "title": "To Be Going to A1",
+          "slug": "to-be-going-to-a1",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 13,
-          "title": "Ge A0 Present Perfect Basics",
-          "slug": "ge-a0-present-perfect-basics",
+          "title": "Ge A1 Present Perfect Basics",
+          "slug": "ge-a1-present-perfect-basics",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
         },
         {
           "lesson": 14,
-          "title": "Mixed Tenses A0 Review",
-          "slug": "mixed-tenses-a0-review",
+          "title": "Mixed Tenses A1 Review",
+          "slug": "mixed-tenses-a1-review",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"
@@ -4713,8 +4713,8 @@
         },
         {
           "lesson": 19,
-          "title": "Introductory A0 A1",
-          "slug": "introductory-a0-a1",
+          "title": "Introductory A1 A1",
+          "slug": "introductory-a1",
           "type": "gv",
           "status": "needs_review",
           "source": "ported-from-legacy"

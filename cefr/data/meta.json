@@ -3,7 +3,7 @@
   "master_version": "1.1",
   "generated_by": "scripts/build-cefr-json.py",
   "do_not_edit": "Derived file. Edit the master Markdown and re-run the script.",
-  "level_storage_rule": "level is one of A1..C2; the A0-A1 band is stored as level A1; starter content has sublevel 'start'; plus levels use sublevel 'p'. There is no A0 level.",
+  "level_storage_rule": "level is one of A1..C2; the A1 band is stored as level A1; starter content has sublevel 'start'; plus levels use sublevel 'p'. There is no A1 level.",
   "descriptor_text_convention": "Each descriptor text completes the sentence 'Can ...' (learner-facing: 'I can ...').",
   "counts": {
     "levels": 7,

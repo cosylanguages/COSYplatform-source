@@ -20,7 +20,7 @@ const ALLOWLIST_WORDS = new Set([
   'COSYevents 🎉',
   'COSY',
   'CEFR',
-  'A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2',
+  'A1', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2',
   'BA', 'BR', 'DE', 'EL', 'EN', 'ES', 'FR', 'HY', 'IT', 'KA', 'PT', 'RU', 'TT',
   'HTML', 'CSS', 'JS', 'JSON', 'XML', 'URL', 'UUID', 'ID', 'Action', 'Email', 'Password',
   'Auto', 'English', 'Français', 'Русский', 'Italiano', 'Ελληνικά'

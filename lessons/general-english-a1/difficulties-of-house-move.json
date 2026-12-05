@@ -1,0 +1,200 @@
+{
+  "id": "difficulties-of-house-move",
+  "title": "Difficulties of house move",
+  "level": "A1",
+  "language": "en",
+  "defaultDuration": 50,
+  "defaultMode": "all",
+  "objectives": [
+    "describe challenges during a home move",
+    "use adjectives like heavy, difficult, busy"
+  ],
+  "links": {
+    "vocabulary": [
+      "heavy",
+      "difficult",
+      "move",
+      "pack",
+      "clean",
+      "busy"
+    ],
+    "grammar": [
+      {
+        "topic_id": "word-order",
+        "manual_url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/word-order.html"
+      }
+    ],
+    "communication": [
+      {
+        "phrase_id": "en:general:classroom-language:can-you-repeat-that-please",
+        "manual_url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/classroom-language.html"
+      }
+    ]
+  },
+  "slides": [
+    {
+      "id": "difficulties-of-house-move-slide-1",
+      "title": "Warm-up & Overview",
+      "stage": "warm-up",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Greet student and introduce lesson objectives for Difficulties of house move."
+        },
+        {
+          "type": "speech",
+          "content": "Welcome to today's lesson: Difficulties of house move! Today we will practice how to describe challenges during a home move."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Lesson Objectives for Difficulties of house move:"
+        },
+        {
+          "type": "blockquote",
+          "content": "describe challenges during a home move; use adjectives like heavy, difficult, busy"
+        }
+      ]
+    },
+    {
+      "id": "difficulties-of-house-move-slide-2",
+      "title": "Vocabulary & Input",
+      "stage": "input",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Introduce target vocabulary and key language structures using concept check questions."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Review key terms and target language below:"
+        },
+        {
+          "type": "blockquote",
+          "content": "Key terms: heavy, difficult, move, pack, clean, busy"
+        }
+      ]
+    },
+    {
+      "id": "difficulties-of-house-move-slide-3",
+      "title": "Controlled Practice",
+      "stage": "controlled-practice",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Check understanding through controlled choice exercise."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Why is moving house described as challenging?"
+        },
+        {
+          "type": "test",
+          "options": [
+            "The wardrobe is heavy and there are boxes to pack.",
+            "It is quiet and easy.",
+            "No furniture exists."
+          ],
+          "answers": [
+            "The wardrobe is heavy and there are boxes to pack."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "difficulties-of-house-move-slide-4",
+      "title": "Reading & Listening Skills",
+      "stage": "reading-listening",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Develop reading comprehension and listening skills."
+        },
+        {
+          "type": "tapescript",
+          "title": "Listening Tapescript",
+          "content": "Moving today is very busy. We have heavy boxes to pack and clean."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Read the short passage below (recycling introduced vocabulary):"
+        },
+        {
+          "type": "blockquote",
+          "content": "Moving house is difficult and busy. The wardrobe is heavy. We pack boxes and clean the flat."
+        },
+        {
+          "type": "instruction",
+          "content": "Listening Task: Listen to your teacher / audio prompt and answer the comprehension question."
+        }
+      ]
+    },
+    {
+      "id": "difficulties-of-house-move-slide-5",
+      "title": "Freer Speaking Practice",
+      "stage": "freer-practice",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Provide communicative speaking practice and personalized interaction."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Discuss what makes moving house difficult and how to organize packing."
+        }
+      ]
+    },
+    {
+      "id": "difficulties-of-house-move-slide-6",
+      "title": "Cool-down & Summary",
+      "stage": "cool-down",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Review key corrections and confirm homework task."
+        },
+        {
+          "type": "speech",
+          "content": "Great work today! Remember to review target words in your mobile app before our next class."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Lesson Summary & Feedback:"
+        },
+        {
+          "type": "blockquote",
+          "content": "Today you practiced: describe challenges during a home move, use adjectives like heavy, difficult, busy."
+        }
+      ]
+    }
+  ]
+}

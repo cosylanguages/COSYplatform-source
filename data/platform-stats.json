@@ -9,8 +9,8 @@
     ]
   },
   "courses": {
-    "available": 30,
-    "total": 182
+    "available": 29,
+    "total": 181
   },
   "lessons": {
     "available": 601,
@@ -19,5 +19,5 @@
   },
   "lessonFilesOnDisk": 604,
   "unlinkedLessonFiles": 5,
-  "generatedAt": "2026-10-02"
+  "generatedAt": "2026-12-05"
 }

@@ -1,0 +1,197 @@
+{
+  "id": "holidays-are-coming",
+  "title": "Holidays are coming",
+  "level": "A1",
+  "language": "en",
+  "defaultDuration": 50,
+  "defaultMode": "all",
+  "objectives": [
+    "express future plans with going to",
+    "talk about holiday celebrations"
+  ],
+  "links": {
+    "vocabulary": [
+      "holiday",
+      "travel",
+      "plan",
+      "celebrate"
+    ],
+    "grammar": [
+      {
+        "topic_id": "going-to"
+      }
+    ],
+    "communication": [
+      {
+        "phrase_id": "en:general:free-time-invitations:would-you-like-to-go-to-the-cinema",
+        "manual_url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/free-time-invitations.html"
+      }
+    ]
+  },
+  "slides": [
+    {
+      "id": "holidays-are-coming-slide-1",
+      "title": "Warm-up & Overview",
+      "stage": "warm-up",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Greet student and introduce lesson objectives for Holidays are coming."
+        },
+        {
+          "type": "speech",
+          "content": "Welcome to today's lesson: Holidays are coming! Today we will practice how to express future plans with going to."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Lesson Objectives for Holidays are coming:"
+        },
+        {
+          "type": "blockquote",
+          "content": "express future plans with going to; talk about holiday celebrations"
+        }
+      ]
+    },
+    {
+      "id": "holidays-are-coming-slide-2",
+      "title": "Vocabulary & Input",
+      "stage": "input",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Introduce target vocabulary and key language structures using concept check questions."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Review key terms and target language below:"
+        },
+        {
+          "type": "blockquote",
+          "content": "Key terms: holiday, travel, plan, celebrate"
+        }
+      ]
+    },
+    {
+      "id": "holidays-are-coming-slide-3",
+      "title": "Controlled Practice",
+      "stage": "controlled-practice",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Check understanding through controlled choice exercise."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Choose the correct structure for future plans:"
+        },
+        {
+          "type": "test",
+          "options": [
+            "I am going to travel",
+            "I going travel",
+            "I travel going"
+          ],
+          "answers": [
+            "I am going to travel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holidays-are-coming-slide-4",
+      "title": "Reading & Listening Skills",
+      "stage": "reading-listening",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Develop reading comprehension and listening skills."
+        },
+        {
+          "type": "tapescript",
+          "title": "Listening Tapescript",
+          "content": "Next week is a holiday. I am going to celebrate with my friends and travel to the beach."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Read the short passage below (recycling introduced vocabulary):"
+        },
+        {
+          "type": "blockquote",
+          "content": "Holidays are coming! I am going to travel with my family. We plan to celebrate together."
+        },
+        {
+          "type": "instruction",
+          "content": "Listening Task: Listen to your teacher / audio prompt and answer the comprehension question."
+        }
+      ]
+    },
+    {
+      "id": "holidays-are-coming-slide-5",
+      "title": "Freer Speaking Practice",
+      "stage": "freer-practice",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Provide communicative speaking practice and personalized interaction."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Tell your teacher what you are going to do for your next holiday or day off."
+        }
+      ]
+    },
+    {
+      "id": "holidays-are-coming-slide-6",
+      "title": "Cool-down & Summary",
+      "stage": "cool-down",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Review key corrections and confirm homework task."
+        },
+        {
+          "type": "speech",
+          "content": "Great work today! Remember to review target words in your mobile app before our next class."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Lesson Summary & Feedback:"
+        },
+        {
+          "type": "blockquote",
+          "content": "Today you practiced: express future plans with going to, talk about holiday celebrations."
+        }
+      ]
+    }
+  ]
+}

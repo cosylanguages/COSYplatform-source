@@ -1,7 +1,7 @@
 if(!window.curriculumData) window.curriculumData = {};
 window.curriculumData.de_a1 = [
 {
-  id:'u0', num:0, color:'#10B981', label:'Einheit 0: Erste Schritte (A0)',
+  id:'u0', num:0, color:'#10B981', label:'Einheit 0: Erste Schritte (A1)',
   arc:'Grüße → Das Alphabet → Zahlen 1-20 → Basis-Aussprache',
   lessons_count:5,
   lessons:[

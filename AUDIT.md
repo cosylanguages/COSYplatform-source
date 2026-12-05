@@ -78,7 +78,7 @@ The following open items consolidated from the legacy `CONVERSION_PLAN.md` repre
    - Approximately 50 French and 35 Russian session HTML files from `cosylanguages/COSYevents` require dedicated roadmap JSON creation (`spoken-fr-<level>.json` and `spoken-ru-<level>.json`) and XML conversion into `lessons/spoken-fr/` and `lessons/spoken-ru/`.
 
 2. **Core General English & Grammar Tracks Content Gap:**
-   - 357 General English sequence entries (A0–C1) and 248 Grammar English sequence entries (A0–C1) are explicitly marked with `"status": "planned"`.
+   - 357 General English sequence entries (A1–C1) and 248 Grammar English sequence entries (A1–C1) are explicitly marked with `"status": "planned"`.
    - These slots require authoring and JSON/XML content conversion to reach 100% resolution.
 
 3. **Phrasal Verbs & Vocabulary Practice Tracks:**

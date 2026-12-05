@@ -9644,8 +9644,8 @@
     "title": "National Aunt and Uncle Day",
     "language": "en",
     "club": "lets-celebrate",
-    "level": "A0",
-    "level_code": "a0",
+    "level": "A1",
+    "level_code": "a1",
     "round_structure": [
       "🟠 Warm-up : Family Circles",
       "🎯 Linguistic Focus (Interactive Grammar)",
@@ -9654,7 +9654,7 @@
       "🟢 Round 2 : Agree or Disagree: The Future"
     ],
     "has_teacher_note": true,
-    "proposed_roadmap_file": "spoken-english-a0.json",
+    "proposed_roadmap_file": "spoken-english-a1.json",
     "proposed_lesson_id": "national-aunt-and-uncle-day",
     "notes_on_ambiguity": "Proposed as a new lesson slot for spoken-english roadmap."
   },
@@ -9851,8 +9851,8 @@
     "title": "Urban Beekeeping Day",
     "language": "en",
     "club": "lets-celebrate",
-    "level": "A0",
-    "level_code": "a0",
+    "level": "A1",
+    "level_code": "a1",
     "round_structure": [
       "🟠 Warm-up",
       "⚡ Grammar Practice : Simple Present &amp; Singular/Plural Nouns",
@@ -9861,7 +9861,7 @@
       "🟢 Round 2 : Agree or Disagree: The Future"
     ],
     "has_teacher_note": true,
-    "proposed_roadmap_file": "spoken-english-a0.json",
+    "proposed_roadmap_file": "spoken-english-a1.json",
     "proposed_lesson_id": "urban-beekeeping-day-starter",
     "notes_on_ambiguity": "Proposed as a new lesson slot for spoken-english roadmap."
   },

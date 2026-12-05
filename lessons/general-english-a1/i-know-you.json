@@ -1,0 +1,198 @@
+{
+  "id": "i-know-you",
+  "title": "I know you",
+  "level": "A1",
+  "language": "en",
+  "defaultDuration": 50,
+  "defaultMode": "all",
+  "objectives": [
+    "ask Wh- questions about family members",
+    "describe family relationships in detail"
+  ],
+  "links": {
+    "vocabulary": [
+      "many",
+      "tell",
+      "nice",
+      "close",
+      "together"
+    ],
+    "grammar": [
+      {
+        "topic_id": "wh-questions"
+      }
+    ],
+    "communication": [
+      {
+        "phrase_id": "en:general:describing-family:how-many-brothers-and-sisters-do-you-have",
+        "manual_url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/describing-family.html"
+      }
+    ]
+  },
+  "slides": [
+    {
+      "id": "i-know-you-slide-1",
+      "title": "Warm-up & Overview",
+      "stage": "warm-up",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Greet student and introduce lesson objectives for I know you."
+        },
+        {
+          "type": "speech",
+          "content": "Welcome to today's lesson: I know you! Today we will practice how to ask Wh- questions about family members."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Lesson Objectives for I know you:"
+        },
+        {
+          "type": "blockquote",
+          "content": "ask Wh- questions about family members; describe family relationships in detail"
+        }
+      ]
+    },
+    {
+      "id": "i-know-you-slide-2",
+      "title": "Vocabulary & Input",
+      "stage": "input",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Introduce target vocabulary and key language structures using concept check questions."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Review key terms and target language below:"
+        },
+        {
+          "type": "blockquote",
+          "content": "Key terms: many, tell, nice, close, together"
+        }
+      ]
+    },
+    {
+      "id": "i-know-you-slide-3",
+      "title": "Controlled Practice",
+      "stage": "controlled-practice",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Check understanding through controlled choice exercise."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Complete the question: '___ cousins do you have?'"
+        },
+        {
+          "type": "test",
+          "options": [
+            "How many",
+            "Where",
+            "What"
+          ],
+          "answers": [
+            "How many"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i-know-you-slide-4",
+      "title": "Reading & Listening Skills",
+      "stage": "reading-listening",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Develop reading comprehension and listening skills."
+        },
+        {
+          "type": "tapescript",
+          "title": "Listening Tapescript",
+          "content": "How many cousins do you have? Tell me about your uncle. He is very nice and close to us."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Read the short passage below (recycling introduced vocabulary):"
+        },
+        {
+          "type": "blockquote",
+          "content": "Tell me about your family. How many relatives do you have? We are close and live together."
+        },
+        {
+          "type": "instruction",
+          "content": "Listening Task: Listen to your teacher / audio prompt and answer the comprehension question."
+        }
+      ]
+    },
+    {
+      "id": "i-know-you-slide-5",
+      "title": "Freer Speaking Practice",
+      "stage": "freer-practice",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Provide communicative speaking practice and personalized interaction."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Interview your partner about their family size, relatives, and close relationships."
+        }
+      ]
+    },
+    {
+      "id": "i-know-you-slide-6",
+      "title": "Cool-down & Summary",
+      "stage": "cool-down",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Review key corrections and confirm homework task."
+        },
+        {
+          "type": "speech",
+          "content": "Great work today! Remember to review target words in your mobile app before our next class."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Lesson Summary & Feedback:"
+        },
+        {
+          "type": "blockquote",
+          "content": "Today you practiced: ask Wh- questions about family members, describe family relationships in detail."
+        }
+      ]
+    }
+  ]
+}

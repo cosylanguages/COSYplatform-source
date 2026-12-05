@@ -1,0 +1,201 @@
+{
+  "id": "we-need-a-flat",
+  "title": "We need a flat",
+  "level": "A1",
+  "language": "en",
+  "defaultDuration": 50,
+  "defaultMode": "all",
+  "objectives": [
+    "describe flat hunting requirements",
+    "use size and opinion adjectives with to be"
+  ],
+  "links": {
+    "vocabulary": [
+      "house",
+      "flat",
+      "apartment",
+      "rent",
+      "live",
+      "big",
+      "small"
+    ],
+    "grammar": [
+      {
+        "topic_id": "to-be",
+        "manual_url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/to-be.html"
+      }
+    ],
+    "communication": [
+      {
+        "phrase_id": "en:general:directions-and-transport:is-there-a-pharmacy-near-here",
+        "manual_url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/directions-and-transport.html"
+      }
+    ]
+  },
+  "slides": [
+    {
+      "id": "we-need-a-flat-slide-1",
+      "title": "Warm-up & Overview",
+      "stage": "warm-up",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Greet student and introduce lesson objectives for We need a flat."
+        },
+        {
+          "type": "speech",
+          "content": "Welcome to today's lesson: We need a flat! Today we will practice how to describe flat hunting requirements."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Lesson Objectives for We need a flat:"
+        },
+        {
+          "type": "blockquote",
+          "content": "describe flat hunting requirements; use size and opinion adjectives with to be"
+        }
+      ]
+    },
+    {
+      "id": "we-need-a-flat-slide-2",
+      "title": "Vocabulary & Input",
+      "stage": "input",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Introduce target vocabulary and key language structures using concept check questions."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Review key terms and target language below:"
+        },
+        {
+          "type": "blockquote",
+          "content": "Key terms: house, flat, apartment, rent, live, big"
+        }
+      ]
+    },
+    {
+      "id": "we-need-a-flat-slide-3",
+      "title": "Controlled Practice",
+      "stage": "controlled-practice",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Check understanding through controlled choice exercise."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "What kind of apartment do they want to rent?"
+        },
+        {
+          "type": "test",
+          "options": [
+            "small apartment",
+            "noisy house",
+            "dirty room"
+          ],
+          "answers": [
+            "small apartment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "we-need-a-flat-slide-4",
+      "title": "Reading & Listening Skills",
+      "stage": "reading-listening",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Develop reading comprehension and listening skills."
+        },
+        {
+          "type": "tapescript",
+          "title": "Listening Tapescript",
+          "content": "We are looking for a flat to rent. We need two bedrooms and a big kitchen."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Read the short passage below (recycling introduced vocabulary):"
+        },
+        {
+          "type": "blockquote",
+          "content": "We need a flat in the city. We want to rent a small apartment. It must be clean and quiet."
+        },
+        {
+          "type": "instruction",
+          "content": "Listening Task: Listen to your teacher / audio prompt and answer the comprehension question."
+        }
+      ]
+    },
+    {
+      "id": "we-need-a-flat-slide-5",
+      "title": "Freer Speaking Practice",
+      "stage": "freer-practice",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Provide communicative speaking practice and personalized interaction."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "State your requirements for renting a flat (location, size, rooms, price)."
+        }
+      ]
+    },
+    {
+      "id": "we-need-a-flat-slide-6",
+      "title": "Cool-down & Summary",
+      "stage": "cool-down",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Review key corrections and confirm homework task."
+        },
+        {
+          "type": "speech",
+          "content": "Great work today! Remember to review target words in your mobile app before our next class."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Lesson Summary & Feedback:"
+        },
+        {
+          "type": "blockquote",
+          "content": "Today you practiced: describe flat hunting requirements, use size and opinion adjectives with to be."
+        }
+      ]
+    }
+  ]
+}

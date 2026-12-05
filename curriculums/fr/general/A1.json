@@ -5,7 +5,7 @@
   "units": [
     {
       "unit": 0,
-      "title": "Unité 0 : Premiers pas (A0)",
+      "title": "Unité 0 : Premiers pas (A1)",
       "lessons": [
         {
           "lesson": 1,
@@ -95,7 +95,7 @@
       ],
       "num": 0,
       "id": "u0",
-      "label": "Unité 0 : Premiers pas (A0)",
+      "label": "Unité 0 : Premiers pas (A1)",
       "color": "#0000F6"
     },
     {

@@ -1,5 +1,5 @@
 <!-- source: https://raw.githubusercontent.com/cosylanguages/COSYevents/main/sessions/lets-celebrate/national-aunt-and-uncle-day.html -->
-<cosy-lesson id="national-aunt-and-uncle-day" level="A0" language="en" title="National Aunt and Uncle Day" default-duration="50" default-mode="all">
+<cosy-lesson id="national-aunt-and-uncle-day" level="A1" language="en" title="National Aunt and Uncle Day" default-duration="50" default-mode="all">
   <!-- SLIDE 1: Warm-up & Vocabulary Review -->
   <cosy-slide id="slide-1" stage="warm-up" duration="50" mode="all">
     <cosy-teacher-notes type="instruction">

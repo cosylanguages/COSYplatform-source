@@ -1,0 +1,199 @@
+{
+  "id": "top-presents",
+  "title": "Top presents",
+  "level": "A1",
+  "language": "en",
+  "defaultDuration": 50,
+  "defaultMode": "all",
+  "objectives": [
+    "express wants and preferences for gifts",
+    "use want + noun / like + noun"
+  ],
+  "links": {
+    "vocabulary": [
+      "gift",
+      "present",
+      "want",
+      "like",
+      "best"
+    ],
+    "grammar": [
+      {
+        "topic_id": "verb-patterns-and-confusions",
+        "manual_url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/verb-patterns-and-confusions.html"
+      }
+    ],
+    "communication": [
+      {
+        "phrase_id": "en:general:free-time-invitations:that-sounds-great",
+        "manual_url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/free-time-invitations.html"
+      }
+    ]
+  },
+  "slides": [
+    {
+      "id": "top-presents-slide-1",
+      "title": "Warm-up & Overview",
+      "stage": "warm-up",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Greet student and introduce lesson objectives for Top presents."
+        },
+        {
+          "type": "speech",
+          "content": "Welcome to today's lesson: Top presents! Today we will practice how to express wants and preferences for gifts."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Lesson Objectives for Top presents:"
+        },
+        {
+          "type": "blockquote",
+          "content": "express wants and preferences for gifts; use want + noun / like + noun"
+        }
+      ]
+    },
+    {
+      "id": "top-presents-slide-2",
+      "title": "Vocabulary & Input",
+      "stage": "input",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Introduce target vocabulary and key language structures using concept check questions."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Review key terms and target language below:"
+        },
+        {
+          "type": "blockquote",
+          "content": "Key terms: gift, present, want, like, best"
+        }
+      ]
+    },
+    {
+      "id": "top-presents-slide-3",
+      "title": "Controlled Practice",
+      "stage": "controlled-practice",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Check understanding through controlled choice exercise."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "What present does the speaker want for birthday?"
+        },
+        {
+          "type": "test",
+          "options": [
+            "a book",
+            "a sofa",
+            "a door"
+          ],
+          "answers": [
+            "a book"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-presents-slide-4",
+      "title": "Reading & Listening Skills",
+      "stage": "reading-listening",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Develop reading comprehension and listening skills."
+        },
+        {
+          "type": "tapescript",
+          "title": "Listening Tapescript",
+          "content": "I want a new computer for my birthday present. What gift do you want?"
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Read the short passage below (recycling introduced vocabulary):"
+        },
+        {
+          "type": "blockquote",
+          "content": "What do you want for your birthday? I want a book. The best present is spending time together."
+        },
+        {
+          "type": "instruction",
+          "content": "Listening Task: Listen to your teacher / audio prompt and answer the comprehension question."
+        }
+      ]
+    },
+    {
+      "id": "top-presents-slide-5",
+      "title": "Freer Speaking Practice",
+      "stage": "freer-practice",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Provide communicative speaking practice and personalized interaction."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Discuss top gift ideas for your friends and what presents you like most."
+        }
+      ]
+    },
+    {
+      "id": "top-presents-slide-6",
+      "title": "Cool-down & Summary",
+      "stage": "cool-down",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Review key corrections and confirm homework task."
+        },
+        {
+          "type": "speech",
+          "content": "Great work today! Remember to review target words in your mobile app before our next class."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Lesson Summary & Feedback:"
+        },
+        {
+          "type": "blockquote",
+          "content": "Today you practiced: express wants and preferences for gifts, use want + noun / like + noun."
+        }
+      ]
+    }
+  ]
+}

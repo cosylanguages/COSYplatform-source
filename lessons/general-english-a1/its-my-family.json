@@ -1,0 +1,202 @@
+{
+  "id": "its-my-family",
+  "title": "It’s my family",
+  "level": "A1",
+  "language": "en",
+  "defaultDuration": 50,
+  "defaultMode": "all",
+  "objectives": [
+    "identify core family member vocabulary",
+    "use numbers 1-100 and plural noun endings"
+  ],
+  "links": {
+    "vocabulary": [
+      "mother",
+      "father",
+      "parent",
+      "son",
+      "daughter",
+      "brother",
+      "sister",
+      "child"
+    ],
+    "grammar": [
+      {
+        "topic_id": "plural-nouns"
+      }
+    ],
+    "communication": [
+      {
+        "phrase_id": "en:general:describing-family:this-is-my-mother",
+        "manual_url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/describing-family.html"
+      }
+    ],
+    "phonetics": "en-pron-a1-07-plural-s-endings"
+  },
+  "slides": [
+    {
+      "id": "its-my-family-slide-1",
+      "title": "Warm-up & Overview",
+      "stage": "warm-up",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Greet student and introduce lesson objectives for It’s my family."
+        },
+        {
+          "type": "speech",
+          "content": "Welcome to today's lesson: It’s my family! Today we will practice how to identify core family member vocabulary."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Lesson Objectives for It’s my family:"
+        },
+        {
+          "type": "blockquote",
+          "content": "identify core family member vocabulary; use numbers 1-100 and plural noun endings"
+        }
+      ]
+    },
+    {
+      "id": "its-my-family-slide-2",
+      "title": "Vocabulary & Input",
+      "stage": "input",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Introduce target vocabulary and key language structures using concept check questions."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Review key terms and target language below:"
+        },
+        {
+          "type": "blockquote",
+          "content": "Key terms: mother, father, parent, son, daughter, brother"
+        }
+      ]
+    },
+    {
+      "id": "its-my-family-slide-3",
+      "title": "Controlled Practice",
+      "stage": "controlled-practice",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Check understanding through controlled choice exercise."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "What is the plural form of 'child'?"
+        },
+        {
+          "type": "test",
+          "options": [
+            "children",
+            "childs",
+            "childrens"
+          ],
+          "answers": [
+            "children"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "its-my-family-slide-4",
+      "title": "Reading & Listening Skills",
+      "stage": "reading-listening",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Develop reading comprehension and listening skills."
+        },
+        {
+          "type": "tapescript",
+          "title": "Listening Tapescript",
+          "content": "This is my mother and father. I have two sons and one daughter. We are a happy family."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Read the short passage below (recycling introduced vocabulary):"
+        },
+        {
+          "type": "blockquote",
+          "content": "My family is big. I have one brother and two sisters. We have three children in our home."
+        },
+        {
+          "type": "instruction",
+          "content": "Listening Task: Listen to your teacher / audio prompt and answer the comprehension question."
+        }
+      ]
+    },
+    {
+      "id": "its-my-family-slide-5",
+      "title": "Freer Speaking Practice",
+      "stage": "freer-practice",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Provide communicative speaking practice and personalized interaction."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Talk about your family members and state how many brothers or sisters you have."
+        }
+      ]
+    },
+    {
+      "id": "its-my-family-slide-6",
+      "title": "Cool-down & Summary",
+      "stage": "cool-down",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Review key corrections and confirm homework task."
+        },
+        {
+          "type": "speech",
+          "content": "Great work today! Remember to review target words in your mobile app before our next class."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Lesson Summary & Feedback:"
+        },
+        {
+          "type": "blockquote",
+          "content": "Today you practiced: identify core family member vocabulary, use numbers 1-100 and plural noun endings."
+        }
+      ]
+    }
+  ]
+}

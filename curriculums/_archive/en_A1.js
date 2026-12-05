@@ -1,7 +1,7 @@
 if(!window.curriculumData) window.curriculumData = {};
 window.curriculumData.en_a1 = [
 {
-  id:'u0', num:0, color:'#10B981', label:'Unit 0: First Steps (A0)',
+  id:'u0', num:0, color:'#10B981', label:'Unit 0: First Steps (A1)',
   arc:'Greetings → The Alphabet → Numbers 1-20 → Basic Pronunciation',
   lessons_count:5,
   lessons:[

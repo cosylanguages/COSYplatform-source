@@ -6,88 +6,88 @@
 
 ## Identified Link Issues
 
-### `lessons/general-english-a0/a-man-of-100-faces.json`
+### `lessons/general-english-a1/a-man-of-100-faces.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/daily-routine-talk.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/all-sorts-of-diets.json`
+### `lessons/general-english-a1/all-sorts-of-diets.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/food-and-ordering.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/difficulties-of-house-move.json`
+### `lessons/general-english-a1/difficulties-of-house-move.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/classroom-language.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/furnish-it.json`
+### `lessons/general-english-a1/furnish-it.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/directions-and-transport.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/holidays-are-coming.json`
+### `lessons/general-english-a1/holidays-are-coming.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/free-time-invitations.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/housewarming-party.json`
+### `lessons/general-english-a1/housewarming-party.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/food-and-ordering.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/how-do-you-feel-today.json`
+### `lessons/general-english-a1/how-do-you-feel-today.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/describing-family.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/how-i-met-my-friend.json`
+### `lessons/general-english-a1/how-i-met-my-friend.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/past-events-basic-narration.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/i-know-you.json`
+### `lessons/general-english-a1/i-know-you.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/describing-family.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/its-my-family.json`
+### `lessons/general-english-a1/its-my-family.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/describing-family.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/live-long.json`
+### `lessons/general-english-a1/live-long.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/asking-and-giving-personal-info.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/my-daily-routine.json`
+### `lessons/general-english-a1/my-daily-routine.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/daily-routine-talk.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/my-little-friend.json`
+### `lessons/general-english-a1/my-little-friend.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/describing-family.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/pack-up.json`
+### `lessons/general-english-a1/pack-up.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/classroom-language.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/perfect-hobby.json`
+### `lessons/general-english-a1/perfect-hobby.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/free-time-invitations.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/remarkable-people.json`
+### `lessons/general-english-a1/remarkable-people.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/asking-and-giving-personal-info.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/shop-online.json`
+### `lessons/general-english-a1/shop-online.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/shopping-basics.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/shopping-day.json`
+### `lessons/general-english-a1/shopping-day.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/shopping-basics.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/temperament-matters.json`
+### `lessons/general-english-a1/temperament-matters.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/daily-routine-talk.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/top-presents.json`
+### `lessons/general-english-a1/top-presents.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/free-time-invitations.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/try-this-shirt.json`
+### `lessons/general-english-a1/try-this-shirt.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/shopping-basics.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/we-need-a-flat.json`
+### `lessons/general-english-a1/we-need-a-flat.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/directions-and-transport.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/what-a-record.json`
+### `lessons/general-english-a1/what-a-record.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/past-events-basic-narration.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/what-do-you-use-every-day.json`
+### `lessons/general-english-a1/what-do-you-use-every-day.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/classroom-language.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/whats-in-your-bag.json`
+### `lessons/general-english-a1/whats-in-your-bag.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/classroom-language.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/whats-the-weather-like-today.json`
+### `lessons/general-english-a1/whats-the-weather-like-today.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/free-time-invitations.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/where-is-my-phone-again.json`
+### `lessons/general-english-a1/where-is-my-phone-again.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/asking-and-giving-personal-info.html`: HTTP status 404 (expected 200)
 
-### `lessons/general-english-a0/who-does-it.json`
+### `lessons/general-english-a1/who-does-it.json`
 - **[Communication Manual URL]** `https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/daily-routine-talk.html`: HTTP status 404 (expected 200)
 
 ### `lessons/general-english-a1/corporate-culture.json`

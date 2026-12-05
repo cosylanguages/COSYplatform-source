@@ -142,7 +142,7 @@ function parseContentMetadata(filePath, fileContent) {
 
   const normalizedPath = relativePath.toLowerCase();
   if (level === 'all') {
-    const levelMatch = normalizedPath.match(/\b(a0|a1|a2|b1|b2|c1|c2)\b/);
+    const levelMatch = normalizedPath.match(/\b(a1|a1|a2|b1|b2|c1|c2)\b/);
     if (levelMatch) level = levelMatch[1].toUpperCase();
   }
 

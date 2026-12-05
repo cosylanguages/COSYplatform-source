@@ -79,13 +79,13 @@ All counts in this section are derived directly from `/docs/roadmap-lesson-resol
 | `roadmaps/cinema-en-b2.json` | 0 | 0 | 0 | 0.0% |
 | `roadmaps/cinema-en-c1.json` | 0 | 0 | 0 | 0.0% |
 | `roadmaps/cinema-en-c2.json` | 0 | 0 | 0 | 0.0% |
-| `roadmaps/general-en-a0.json` | 32 | 14 | 46 | 69.6% |
+| `roadmaps/general-en-a1-foundations.json` | 32 | 14 | 46 | 69.6% |
 | `roadmaps/general-en-a1.json` | 8 | 55 | 63 | 12.7% |
 | `roadmaps/general-en-a2.json` | 0 | 71 | 71 | 0.0% |
 | `roadmaps/general-en-b1.json` | 0 | 81 | 81 | 0.0% |
 | `roadmaps/general-en-b2.json` | 0 | 72 | 72 | 0.0% |
 | `roadmaps/general-en-c1.json` | 1 | 64 | 65 | 1.5% |
-| `roadmaps/grammar-en-a0.json` | 0 | 42 | 42 | 0.0% |
+| `roadmaps/grammar-en-a1-foundations.json` | 0 | 42 | 42 | 0.0% |
 | `roadmaps/grammar-en-a1.json` | 0 | 42 | 42 | 0.0% |
 | `roadmaps/grammar-en-a2.json` | 0 | 34 | 34 | 0.0% |
 | `roadmaps/grammar-en-b1.json` | 0 | 52 | 52 | 0.0% |

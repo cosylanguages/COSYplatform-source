@@ -42,16 +42,16 @@ To update the CEFR reference system, follow these steps:
 Level storage and representation strictly follow section 0.2 of the master reference specification:
 
 - **Stored Levels:** Valid `level` values in data are `A1`, `A2`, `B1`, `B2`, `C1`, and `C2`.
-- **No A0 Level:** There is **NO** `A0` level in data. The starter stage is part of the combined **A0–A1** band.
-- **A0–A1 Band Storage:** The A0–A1 band is stored as level `A1` with sublevel `"start"` (coded as `A1s` in reference tables).
-- **Sublevel Values:** Valid `sublevel` values are `null`, `"start"` (for A0 starter content), and `"p"` (for plus levels such as `A2p`, `B1p`, `B2p`).
-- **Display Label Only:** `"A0-A1"` is strictly a folder or UI display label (e.g., `a0_a1`). It must **never** be stored as a `level` field value in data.
+- **No A1 Level:** There is **NO** `A1` level in data. The starter stage is part of the combined **A1** band.
+- **A1 Band Storage:** The A1 band is stored as level `A1` with sublevel `"start"` (coded as `A1s` in reference tables).
+- **Sublevel Values:** Valid `sublevel` values are `null`, `"start"` (for A1 starter content), and `"p"` (for plus levels such as `A2p`, `B1p`, `B2p`).
+- **Display Label Only:** `"A1"` is strictly a folder or UI display label (e.g., `a1`). It must **never** be stored as a `level` field value in data.
 
 | Field | Values | Meaning |
 |---|---|---|
-| `level` | `A1`, `A2`, `B1`, `B2`, `C1`, `C2` | Canonical CEFR level. The A0–A1 band is stored as `A1`. |
-| `sublevel` | `null`, `"start"`, `"p"` | `"start"` = starter part of A0–A1 band (`A1s`). `"p"` = plus level (`A2p`, `B1p`, `B2p`). |
-| `band` | `A0-A1` | UI display label or folder name only. Never stored as a `level` value. |
+| `level` | `A1`, `A2`, `B1`, `B2`, `C1`, `C2` | Canonical CEFR level. The A1 band is stored as `A1`. |
+| `sublevel` | `null`, `"start"`, `"p"` | `"start"` = starter part of A1 band (`A1s`). `"p"` = plus level (`A2p`, `B1p`, `B2p`). |
+| `band` | `A1` | UI display label or folder name only. Never stored as a `level` value. |
 
 ---
 

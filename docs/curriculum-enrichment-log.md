@@ -33,38 +33,38 @@
 ### Course: `curriculums/en/general/A1.json`
 
 - Preserved Section Grouping: Added `section` fields (1..11) across 22 units.
-- Appended draft lesson `hello-friend` (general-english-a0.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `pronouns-plus-to-be` (general-english-a0.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `young-and-beautiful` (general-english-a0.json) → placed in topically relevant Unit "MODULE 2. PEOPLE & RELATIONSHIPS" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `time-to-show-off` (general-english-a0.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `its-my-family` (general-english-a0.json) → placed in topically relevant Unit "MODULE 2. PEOPLE & RELATIONSHIPS" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `how-do-you-feel-today` (general-english-a0.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `my-little-friend` (general-english-a0.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `i-know-you` (general-english-a0.json) → placed in topically relevant Unit "MODULE 2. PEOPLE & RELATIONSHIPS" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `where-is-my-phone-again` (general-english-a0.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `whats-in-your-bag` (general-english-a0.json) → placed in topically relevant Unit "MODULE 3. OBJECTS & PERSONAL SPACE" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `what-do-you-use-every-day` (general-english-a0.json) → placed in topically relevant Unit "MODULE 3. OBJECTS & PERSONAL SPACE" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `pack-up` (general-english-a0.json) → placed in new end-of-course Unit "Additional Legacy Topics & Draft Lessons" [status: needs_review, source: ported-from-legacy]
-- Matched legacy slug `my-daily-routine` (general-english-a0.json) → assigned `slug` on nested lesson `22.2 Project 2. My Daily Routine & Perfect Day`
-- Appended draft lesson `who-does-it` (general-english-a0.json) → placed in topically relevant Unit "MODULE 22. A1 INTEGRATED PROJECTS" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `a-man-of-100-faces` (general-english-a0.json) → placed in topically relevant Unit "MODULE 22. A1 INTEGRATED PROJECTS" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `temperament-matters` (general-english-a0.json) → placed in topically relevant Unit "MODULE 22. A1 INTEGRATED PROJECTS" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `whats-the-weather-like-today` (general-english-a0.json) → placed in topically relevant Unit "MODULE 14. FREE TIME & HOBBIES" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `perfect-hobby` (general-english-a0.json) → placed in topically relevant Unit "MODULE 14. FREE TIME & HOBBIES" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `holidays-are-coming` (general-english-a0.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `top-presents` (general-english-a0.json) → placed in topically relevant Unit "MODULE 14. FREE TIME & HOBBIES" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `we-need-a-flat` (general-english-a0.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `furnish-it` (general-english-a0.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `housewarming-party` (general-english-a0.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `difficulties-of-house-move` (general-english-a0.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `all-sorts-of-diets` (general-english-a0.json) → placed in new end-of-course Unit "Additional Legacy Topics & Draft Lessons" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `try-this-shirt` (general-english-a0.json) → placed in topically relevant Unit "MODULE 7. CLOTHES & APPEARANCE" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `shopping-day` (general-english-a0.json) → placed in topically relevant Unit "MODULE 5. FOOD & DRINK" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `shop-online` (general-english-a0.json) → placed in topically relevant Unit "MODULE 5. FOOD & DRINK" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `live-long` (general-english-a0.json) → placed in topically relevant Unit "MODULE 2. PEOPLE & RELATIONSHIPS" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `remarkable-people` (general-english-a0.json) → placed in topically relevant Unit "MODULE 2. PEOPLE & RELATIONSHIPS" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `how-i-met-my-friend` (general-english-a0.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `what-a-record` (general-english-a0.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `hello-friend` (general-english-a1.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `pronouns-plus-to-be` (general-english-a1.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `young-and-beautiful` (general-english-a1.json) → placed in topically relevant Unit "MODULE 2. PEOPLE & RELATIONSHIPS" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `time-to-show-off` (general-english-a1.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `its-my-family` (general-english-a1.json) → placed in topically relevant Unit "MODULE 2. PEOPLE & RELATIONSHIPS" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `how-do-you-feel-today` (general-english-a1.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `my-little-friend` (general-english-a1.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `i-know-you` (general-english-a1.json) → placed in topically relevant Unit "MODULE 2. PEOPLE & RELATIONSHIPS" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `where-is-my-phone-again` (general-english-a1.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `whats-in-your-bag` (general-english-a1.json) → placed in topically relevant Unit "MODULE 3. OBJECTS & PERSONAL SPACE" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `what-do-you-use-every-day` (general-english-a1.json) → placed in topically relevant Unit "MODULE 3. OBJECTS & PERSONAL SPACE" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `pack-up` (general-english-a1.json) → placed in new end-of-course Unit "Additional Legacy Topics & Draft Lessons" [status: needs_review, source: ported-from-legacy]
+- Matched legacy slug `my-daily-routine` (general-english-a1.json) → assigned `slug` on nested lesson `22.2 Project 2. My Daily Routine & Perfect Day`
+- Appended draft lesson `who-does-it` (general-english-a1.json) → placed in topically relevant Unit "MODULE 22. A1 INTEGRATED PROJECTS" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `a-man-of-100-faces` (general-english-a1.json) → placed in topically relevant Unit "MODULE 22. A1 INTEGRATED PROJECTS" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `temperament-matters` (general-english-a1.json) → placed in topically relevant Unit "MODULE 22. A1 INTEGRATED PROJECTS" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `whats-the-weather-like-today` (general-english-a1.json) → placed in topically relevant Unit "MODULE 14. FREE TIME & HOBBIES" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `perfect-hobby` (general-english-a1.json) → placed in topically relevant Unit "MODULE 14. FREE TIME & HOBBIES" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `holidays-are-coming` (general-english-a1.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `top-presents` (general-english-a1.json) → placed in topically relevant Unit "MODULE 14. FREE TIME & HOBBIES" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `we-need-a-flat` (general-english-a1.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `furnish-it` (general-english-a1.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `housewarming-party` (general-english-a1.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `difficulties-of-house-move` (general-english-a1.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `all-sorts-of-diets` (general-english-a1.json) → placed in new end-of-course Unit "Additional Legacy Topics & Draft Lessons" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `try-this-shirt` (general-english-a1.json) → placed in topically relevant Unit "MODULE 7. CLOTHES & APPEARANCE" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `shopping-day` (general-english-a1.json) → placed in topically relevant Unit "MODULE 5. FOOD & DRINK" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `shop-online` (general-english-a1.json) → placed in topically relevant Unit "MODULE 5. FOOD & DRINK" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `live-long` (general-english-a1.json) → placed in topically relevant Unit "MODULE 2. PEOPLE & RELATIONSHIPS" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `remarkable-people` (general-english-a1.json) → placed in topically relevant Unit "MODULE 2. PEOPLE & RELATIONSHIPS" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `how-i-met-my-friend` (general-english-a1.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `what-a-record` (general-english-a1.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
 - Appended draft lesson `nice-to-meet-you` (general-english-a1.json) → placed in topically relevant Unit "MODULE 2. PEOPLE & RELATIONSHIPS" [status: needs_review, source: ported-from-legacy]
 - Appended draft lesson `more-about-me` (general-english-a1.json) → placed in topically relevant Unit "MODULE 2. PEOPLE & RELATIONSHIPS" [status: needs_review, source: ported-from-legacy]
 - Appended draft lesson `family-exchange` (general-english-a1.json) → placed in topically relevant Unit "MODULE 2. PEOPLE & RELATIONSHIPS" [status: needs_review, source: ported-from-legacy]
@@ -113,95 +113,95 @@
 - Appended draft lesson `air-or-water` (general-english-a1.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
 - Appended draft lesson `you-must-behave` (general-english-a1.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
 - Appended draft lesson `for-better-or-for-worse` (general-english-a1.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-pronouns-to-be-positive` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-to-be-negative-forms` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-to-be-questions-short-answers` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-article-a-an-with-jobs` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-possessive-adjectives` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `have-got-a0` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 3. OBJECTS & PERSONAL SPACE" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-numbers-1-12` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-plural-nouns` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-present-simple-positive` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-present-simple-negative` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-present-simple-questions-answers` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 5. FOOD & DRINK" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-imperative` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-objective-pronouns` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-word-order` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 5. FOOD & DRINK" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-adverbs-of-frequency` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 14. FREE TIME & HOBBIES" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-determiners-this-that-these-those` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 7. CLOTHES & APPEARANCE" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `prepositions-of-place-a0` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-there-is-there-are` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-numbers-cardinal-large` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-ordinal-numbers` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-possessive-s` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 2. PEOPLE & RELATIONSHIPS" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `present-continuous-a0` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `present-simple-vs-present-continuous-a0` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-would-like-to-verb` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-like-love-hate-ving` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
-- Matched legacy topic `ge-a0-would-like-vs-like` (grammar-english-a0.json) → covered by nested lesson `Ge A0 Would Like to Verb`
-- Appended draft lesson `prepositions-of-time-a0` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `uncountable-nouns-a0` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 5. FOOD & DRINK" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-some-any-no` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 2. PEOPLE & RELATIONSHIPS" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `articles-a-the-a0` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 3. OBJECTS & PERSONAL SPACE" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-to-be-past-forms` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 17. PAST EXPERIENCES (MOVING TOWARDS A2)" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-past-simple-regular-verbs` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 17. PAST EXPERIENCES (MOVING TOWARDS A2)" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-past-simple-irregular-verbs` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 17. PAST EXPERIENCES (MOVING TOWARDS A2)" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-can-for-abilities` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-linkers-and-but-or` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 2. PEOPLE & RELATIONSHIPS" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-comparative-degree` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 22. A1 INTEGRATED PROJECTS" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-superlative-degree` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 22. A1 INTEGRATED PROJECTS" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `degrees-of-comparison-a0` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 3. OBJECTS & PERSONAL SPACE" [status: needs_review, source: ported-from-legacy]
-- Matched legacy slug `future-simple-a0` (grammar-english-a0.json) → assigned `slug` on nested lesson `18.5 Simple Predictions & Opinions About Future`
-- Appended draft lesson `to-be-going-to-a0` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 22. A1 INTEGRATED PROJECTS" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `ge-a0-present-perfect-basics` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 22. A1 INTEGRATED PROJECTS" [status: needs_review, source: ported-from-legacy]
-- Appended draft lesson `mixed-tenses-a0-review` (grammar-english-a0.json) → placed in topically relevant Unit "MODULE 22. A1 INTEGRATED PROJECTS" [status: needs_review, source: ported-from-legacy]
-- Matched legacy topic `ge-a1-pronouns-to-be-positive` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Pronouns to Be Positive`
-- Matched legacy topic `ge-a1-to-be-negative-forms` (grammar-english-a1.json) → covered by nested lesson `Ge A0 to Be Negative Forms`
-- Matched legacy topic `ge-a1-to-be-questions-short-answers` (grammar-english-a1.json) → covered by nested lesson `Ge A0 to Be Questions Short Answers`
-- Matched legacy topic `ge-a1-article-a-an-with-jobs` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Article a an with Jobs`
-- Matched legacy topic `ge-a1-possessive-adjectives` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Possessive Adjectives`
-- Matched legacy topic `have-got-a1` (grammar-english-a1.json) → covered by nested lesson `Have Got A0`
+- Appended draft lesson `ge-a1-pronouns-to-be-positive` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-to-be-negative-forms` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-to-be-questions-short-answers` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-article-a-an-with-jobs` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-possessive-adjectives` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `have-got-a1` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 3. OBJECTS & PERSONAL SPACE" [status: needs_review, source: ported-from-legacy]
 - Appended draft lesson `ge-a1-numbers-1-12` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
-- Matched legacy topic `ge-a1-plural-nouns` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Plural Nouns`
-- Matched legacy topic `ge-a1-present-simple-positive` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Present Simple Positive`
-- Matched legacy topic `ge-a1-present-simple-negative` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Present Simple Negative`
-- Matched legacy topic `ge-a1-present-simple-questions-answers` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Present Simple Questions Answers`
+- Appended draft lesson `ge-a1-plural-nouns` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-present-simple-positive` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-present-simple-negative` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-present-simple-questions-answers` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 5. FOOD & DRINK" [status: needs_review, source: ported-from-legacy]
 - Appended draft lesson `ge-a1-imperative` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
-- Matched legacy topic `ge-a1-objective-pronouns` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Objective Pronouns`
-- Matched legacy topic `ge-a1-word-order` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Word Order`
-- Matched legacy topic `ge-a1-adverbs-of-frequency` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Adverbs of Frequency`
-- Matched legacy topic `ge-a1-determiners-this-that-these-those` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Determiners This That These Those`
-- Matched legacy topic `prepositions-of-place-a1` (grammar-english-a1.json) → covered by nested lesson `Prepositions of Place A0`
-- Matched legacy topic `ge-a1-there-is-there-are` (grammar-english-a1.json) → covered by nested lesson `Ge A0 There Is There Are`
-- Matched legacy topic `ge-a1-numbers-cardinal-large` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Numbers Cardinal Large`
-- Matched legacy topic `ge-a1-ordinal-numbers` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Ordinal Numbers`
+- Appended draft lesson `ge-a1-objective-pronouns` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-word-order` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 5. FOOD & DRINK" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-adverbs-of-frequency` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 14. FREE TIME & HOBBIES" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-determiners-this-that-these-those` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 7. CLOTHES & APPEARANCE" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `prepositions-of-place-a1` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-there-is-there-are` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-numbers-cardinal-large` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-ordinal-numbers` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-possessive-s` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 2. PEOPLE & RELATIONSHIPS" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `present-continuous-a1` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `present-simple-vs-present-continuous-a1` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-would-like-to-verb` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-like-love-hate-ving` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
+- Matched legacy topic `ge-a1-would-like-vs-like` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Would Like to Verb`
+- Appended draft lesson `prepositions-of-time-a1` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `uncountable-nouns-a1` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 5. FOOD & DRINK" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-some-any-no` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 2. PEOPLE & RELATIONSHIPS" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `articles-a-the-a1` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 3. OBJECTS & PERSONAL SPACE" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-to-be-past-forms` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 17. PAST EXPERIENCES (MOVING TOWARDS A2)" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-past-simple-regular-verbs` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 17. PAST EXPERIENCES (MOVING TOWARDS A2)" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-past-simple-irregular-verbs` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 17. PAST EXPERIENCES (MOVING TOWARDS A2)" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-can-for-abilities` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-linkers-and-but-or` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 2. PEOPLE & RELATIONSHIPS" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-comparative-degree` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 22. A1 INTEGRATED PROJECTS" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-superlative-degree` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 22. A1 INTEGRATED PROJECTS" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `degrees-of-comparison-a1` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 3. OBJECTS & PERSONAL SPACE" [status: needs_review, source: ported-from-legacy]
+- Matched legacy slug `future-simple-a1` (grammar-english-a1.json) → assigned `slug` on nested lesson `18.5 Simple Predictions & Opinions About Future`
+- Appended draft lesson `to-be-going-to-a1` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 22. A1 INTEGRATED PROJECTS" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `ge-a1-present-perfect-basics` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 22. A1 INTEGRATED PROJECTS" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `mixed-tenses-a1-review` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 22. A1 INTEGRATED PROJECTS" [status: needs_review, source: ported-from-legacy]
+- Matched legacy topic `ge-a1-pronouns-to-be-positive` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Pronouns to Be Positive`
+- Matched legacy topic `ge-a1-to-be-negative-forms` (grammar-english-a1.json) → covered by nested lesson `Ge A1 to Be Negative Forms`
+- Matched legacy topic `ge-a1-to-be-questions-short-answers` (grammar-english-a1.json) → covered by nested lesson `Ge A1 to Be Questions Short Answers`
+- Matched legacy topic `ge-a1-article-a-an-with-jobs` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Article a an with Jobs`
+- Matched legacy topic `ge-a1-possessive-adjectives` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Possessive Adjectives`
+- Matched legacy topic `have-got-a1` (grammar-english-a1.json) → covered by nested lesson `Have Got A1`
+- Appended draft lesson `ge-a1-numbers-1-12` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 1. FIRST CONTACT & PERSONAL IDENTITY" [status: needs_review, source: ported-from-legacy]
+- Matched legacy topic `ge-a1-plural-nouns` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Plural Nouns`
+- Matched legacy topic `ge-a1-present-simple-positive` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Present Simple Positive`
+- Matched legacy topic `ge-a1-present-simple-negative` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Present Simple Negative`
+- Matched legacy topic `ge-a1-present-simple-questions-answers` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Present Simple Questions Answers`
+- Appended draft lesson `ge-a1-imperative` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
+- Matched legacy topic `ge-a1-objective-pronouns` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Objective Pronouns`
+- Matched legacy topic `ge-a1-word-order` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Word Order`
+- Matched legacy topic `ge-a1-adverbs-of-frequency` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Adverbs of Frequency`
+- Matched legacy topic `ge-a1-determiners-this-that-these-those` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Determiners This That These Those`
+- Matched legacy topic `prepositions-of-place-a1` (grammar-english-a1.json) → covered by nested lesson `Prepositions of Place A1`
+- Matched legacy topic `ge-a1-there-is-there-are` (grammar-english-a1.json) → covered by nested lesson `Ge A1 There Is There Are`
+- Matched legacy topic `ge-a1-numbers-cardinal-large` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Numbers Cardinal Large`
+- Matched legacy topic `ge-a1-ordinal-numbers` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Ordinal Numbers`
 - Appended draft lesson `ge-a1-possessive-s` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 4. HOME & EVERYDAY ENVIRONMENT" [status: needs_review, source: ported-from-legacy]
-- Matched legacy topic `present-continuous-a1` (grammar-english-a1.json) → covered by nested lesson `Present Continuous A0`
-- Matched legacy topic `present-simple-vs-present-continuous-a1` (grammar-english-a1.json) → covered by nested lesson `Present Simple Vs Present Continuous A0`
-- Matched legacy topic `ge-a1-would-like-to-verb` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Would Like to Verb`
-- Matched legacy topic `ge-a1-like-love-hate-ving` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Like Love Hate Ving`
-- Matched legacy topic `ge-a1-would-like-vs-like` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Would Like to Verb`
-- Matched legacy topic `prepositions-of-time-a1` (grammar-english-a1.json) → covered by nested lesson `Prepositions of Time A0`
-- Matched legacy topic `uncountable-nouns-a1` (grammar-english-a1.json) → covered by nested lesson `Uncountable Nouns A0`
-- Matched legacy topic `ge-a1-some-any-no` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Some Any No`
-- Matched legacy topic `articles-a-the-a1` (grammar-english-a1.json) → covered by nested lesson `Articles a the A0`
-- Matched legacy topic `ge-a1-to-be-past-forms` (grammar-english-a1.json) → covered by nested lesson `Ge A0 to Be Past Forms`
-- Matched legacy topic `ge-a1-past-simple-regular-verbs` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Past Simple Regular Verbs`
-- Matched legacy topic `ge-a1-past-simple-irregular-verbs` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Past Simple Irregular Verbs`
-- Matched legacy topic `ge-a1-can-for-abilities` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Can for Abilities`
-- Matched legacy topic `ge-a1-linkers-and-but-or` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Linkers and but Or`
-- Matched legacy topic `ge-a1-comparative-degree` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Comparative Degree`
-- Matched legacy topic `ge-a1-superlative-degree` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Superlative Degree`
-- Matched legacy topic `degrees-of-comparison-a1` (grammar-english-a1.json) → covered by nested lesson `Degrees of Comparison A0`
+- Matched legacy topic `present-continuous-a1` (grammar-english-a1.json) → covered by nested lesson `Present Continuous A1`
+- Matched legacy topic `present-simple-vs-present-continuous-a1` (grammar-english-a1.json) → covered by nested lesson `Present Simple Vs Present Continuous A1`
+- Matched legacy topic `ge-a1-would-like-to-verb` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Would Like to Verb`
+- Matched legacy topic `ge-a1-like-love-hate-ving` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Like Love Hate Ving`
+- Matched legacy topic `ge-a1-would-like-vs-like` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Would Like to Verb`
+- Matched legacy topic `prepositions-of-time-a1` (grammar-english-a1.json) → covered by nested lesson `Prepositions of Time A1`
+- Matched legacy topic `uncountable-nouns-a1` (grammar-english-a1.json) → covered by nested lesson `Uncountable Nouns A1`
+- Matched legacy topic `ge-a1-some-any-no` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Some Any No`
+- Matched legacy topic `articles-a-the-a1` (grammar-english-a1.json) → covered by nested lesson `Articles a the A1`
+- Matched legacy topic `ge-a1-to-be-past-forms` (grammar-english-a1.json) → covered by nested lesson `Ge A1 to Be Past Forms`
+- Matched legacy topic `ge-a1-past-simple-regular-verbs` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Past Simple Regular Verbs`
+- Matched legacy topic `ge-a1-past-simple-irregular-verbs` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Past Simple Irregular Verbs`
+- Matched legacy topic `ge-a1-can-for-abilities` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Can for Abilities`
+- Matched legacy topic `ge-a1-linkers-and-but-or` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Linkers and but Or`
+- Matched legacy topic `ge-a1-comparative-degree` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Comparative Degree`
+- Matched legacy topic `ge-a1-superlative-degree` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Superlative Degree`
+- Matched legacy topic `degrees-of-comparison-a1` (grammar-english-a1.json) → covered by nested lesson `Degrees of Comparison A1`
 - Matched legacy topic `future-simple-a1` (grammar-english-a1.json) → covered by nested lesson `18.5 Simple Predictions & Opinions About Future`
 - Appended draft lesson `to-be-going-to-a1` (grammar-english-a1.json) → placed in topically relevant Unit "MODULE 22. A1 INTEGRATED PROJECTS" [status: needs_review, source: ported-from-legacy]
-- Matched legacy topic `ge-a1-present-perfect-basics` (grammar-english-a1.json) → covered by nested lesson `Ge A0 Present Perfect Basics`
-- Matched legacy topic `mixed-tenses-a1-review` (grammar-english-a1.json) → covered by nested lesson `Mixed Tenses A0 Review`
+- Matched legacy topic `ge-a1-present-perfect-basics` (grammar-english-a1.json) → covered by nested lesson `Ge A1 Present Perfect Basics`
+- Matched legacy topic `mixed-tenses-a1-review` (grammar-english-a1.json) → covered by nested lesson `Mixed Tenses A1 Review`
 - Appended draft lesson `time-a1` (vocabulary-english-a1.json) → placed in new end-of-course Unit "Additional Legacy Topics & Draft Lessons" [status: needs_review, source: ported-from-legacy]
 - Appended draft lesson `dates-a1` (vocabulary-english-a1.json) → placed in new end-of-course Unit "Additional Legacy Topics & Draft Lessons" [status: needs_review, source: ported-from-legacy]
 - Appended draft lesson `numerals-a1` (vocabulary-english-a1.json) → placed in new end-of-course Unit "Additional Legacy Topics & Draft Lessons" [status: needs_review, source: ported-from-legacy]
 - Matched legacy slug `countries-nationalities-a1` (vocabulary-english-a1.json) → assigned `slug` on nested lesson `1.4 Countries & Nationalities`
-- Appended draft lesson `introductory-a0-a1` (introductory-english.json) → placed in new end-of-course Unit "Additional Legacy Topics & Draft Lessons" [status: needs_review, source: ported-from-legacy]
+- Appended draft lesson `introductory-a1` (introductory-english.json) → placed in new end-of-course Unit "Additional Legacy Topics & Draft Lessons" [status: needs_review, source: ported-from-legacy]
 - Appended draft lesson `introductory-a2` (introductory-english.json) → placed in topically relevant Unit "Additional Legacy Topics & Draft Lessons" [status: needs_review, source: ported-from-legacy]
 - Appended draft lesson `introductory-b1` (introductory-english.json) → placed in topically relevant Unit "Additional Legacy Topics & Draft Lessons" [status: needs_review, source: ported-from-legacy]
 - Appended draft lesson `introductory-b2` (introductory-english.json) → placed in topically relevant Unit "Additional Legacy Topics & Draft Lessons" [status: needs_review, source: ported-from-legacy]

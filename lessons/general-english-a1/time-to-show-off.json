@@ -1,0 +1,200 @@
+{
+  "id": "time-to-show-off",
+  "title": "Time to show off",
+  "level": "A1",
+  "language": "en",
+  "defaultDuration": 50,
+  "defaultMode": "all",
+  "objectives": [
+    "consolidate greetings, self-introductions, and basic Q&A",
+    "respond to common polite prompts"
+  ],
+  "links": {
+    "vocabulary": [
+      "nice",
+      "welcome",
+      "excuse",
+      "happy",
+      "student",
+      "teacher"
+    ],
+    "grammar": [
+      {
+        "topic_id": "to-be",
+        "manual_url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/to-be.html"
+      }
+    ],
+    "communication": [
+      {
+        "phrase_id": "en:general:greetings-and-introductions:good-morning-how-are-you",
+        "manual_url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/greetings-and-introductions.html"
+      }
+    ]
+  },
+  "slides": [
+    {
+      "id": "time-to-show-off-slide-1",
+      "title": "Warm-up & Overview",
+      "stage": "warm-up",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Greet student and introduce lesson objectives for Time to show off."
+        },
+        {
+          "type": "speech",
+          "content": "Welcome to today's lesson: Time to show off! Today we will practice how to consolidate greetings, self-introductions, and basic Q&A."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Lesson Objectives for Time to show off:"
+        },
+        {
+          "type": "blockquote",
+          "content": "consolidate greetings, self-introductions, and basic Q&A; respond to common polite prompts"
+        }
+      ]
+    },
+    {
+      "id": "time-to-show-off-slide-2",
+      "title": "Vocabulary & Input",
+      "stage": "input",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Introduce target vocabulary and key language structures using concept check questions."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Review key terms and target language below:"
+        },
+        {
+          "type": "blockquote",
+          "content": "Key terms: nice, welcome, excuse, happy, student, teacher"
+        }
+      ]
+    },
+    {
+      "id": "time-to-show-off-slide-3",
+      "title": "Controlled Practice",
+      "stage": "controlled-practice",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Check understanding through controlled choice exercise."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "What is the polite response to 'Nice to meet you'?"
+        },
+        {
+          "type": "test",
+          "options": [
+            "Nice to meet you too!",
+            "Goodbye!",
+            "I am not fine."
+          ],
+          "answers": [
+            "Nice to meet you too!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "time-to-show-off-slide-4",
+      "title": "Reading & Listening Skills",
+      "stage": "reading-listening",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Develop reading comprehension and listening skills."
+        },
+        {
+          "type": "tapescript",
+          "title": "Listening Tapescript",
+          "content": "Hello, what is your name? Nice to meet you! How are you today? I am fine, thank you."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Read the short passage below (recycling introduced vocabulary):"
+        },
+        {
+          "type": "blockquote",
+          "content": "Hello! Nice to meet you. How are you? I am fine, thanks. Welcome to our English class."
+        },
+        {
+          "type": "instruction",
+          "content": "Listening Task: Listen to your teacher / audio prompt and answer the comprehension question."
+        }
+      ]
+    },
+    {
+      "id": "time-to-show-off-slide-5",
+      "title": "Freer Speaking Practice",
+      "stage": "freer-practice",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Provide communicative speaking practice and personalized interaction."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Roleplay a first-meeting conversation with your partner covering name, origin, and feelings."
+        }
+      ]
+    },
+    {
+      "id": "time-to-show-off-slide-6",
+      "title": "Cool-down & Summary",
+      "stage": "cool-down",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Review key corrections and confirm homework task."
+        },
+        {
+          "type": "speech",
+          "content": "Great work today! Remember to review target words in your mobile app before our next class."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Lesson Summary & Feedback:"
+        },
+        {
+          "type": "blockquote",
+          "content": "Today you practiced: consolidate greetings, self-introductions, and basic Q&A, respond to common polite prompts."
+        }
+      ]
+    }
+  ]
+}

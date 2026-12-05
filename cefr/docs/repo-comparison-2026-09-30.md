@@ -4,7 +4,7 @@
 
 > **Decisions taken after this report (2026-09-30)**
 > 1. The CEFR master lives in **COSYplatform** (`cefr/`). Other repos use read-only mirrors. This replaces the recommendation to use COSYdata.
-> 2. **There is no separate A0 level.** A0 is the starter part of the combined A0–A1 band. Data stores `level: A1` plus `sublevel: start`; `A0-A1` is only a folder/display label. This replaces the recommendation in section 2.1 to keep `A0` as a repo code; read every "A0" recommendation below with this in mind.
+> 2. **There is no separate A1 level.** A1 is the starter part of the combined A1 band. Data stores `level: A1` plus `sublevel: start`; `A1` is only a folder/display label. This replaces the recommendation in section 2.1 to keep `A1` as a repo code; read every "A1" recommendation below with this in mind.
 > 3. The master's `domain` field is renamed **`use_domain`**; the repos' `domain` (course track) stays as is.
 
 ## 0. What was checked, and limits
@@ -18,7 +18,7 @@ I downloaded full snapshots of the four repos and read READMEs, docs, schemas an
 ## 1. Headline findings
 
 1. **The repos already have a CEFR skeleton, but no shared descriptor layer.** Every repo tags by level, yet nothing links a lesson, word, session or manual to a can-do descriptor. Platform lessons have free-text `cando` strings, not IDs.
-2. **Level labels disagree.** Vocabulary, platform and events use `A0` (or `A0-A1`); the CEFR name is Pre-A1; the platform and manuals curriculum schemas accept only `A1`–`C2`, so they cannot validate A0 files.
+2. **Level labels disagree.** Vocabulary, platform and events use `A1` (or `A1`); the CEFR name is Pre-A1; the platform and manuals curriculum schemas accept only `A1`–`C2`, so they cannot validate A1 files.
 3. **Coverage is very uneven.** English is near-complete; French and Russian are strong in the platform; the other 11 languages are mostly A1 only.
 4. **Three theme systems exist** (COSYdata themes, platform modules/units, event clubs), plus the master's 22. They describe different things and need a crosswalk.
 5. **The `domain` field means something different in the repos** (course track) than in the master (personal/public/occupational/educational). Rename the master field.
@@ -33,12 +33,12 @@ I downloaded full snapshots of the four repos and read READMEs, docs, schemas an
 | Where | What it uses | Issue |
 |---|---|---|
 | Master | `PA1, A1 … C2`, plus `A2p, B1p, B2p` | |
-| COSYdata vocabulary / phrases / competency schema | enum `A0, A1, A2, B1, B2, C1, C2`; folder `a0_a1` merges A0+A1 | EN a0_a1 holds 266 `A0` and 1,374 `A1` entries in one folder |
-| COSYplatform | `A0` roadmaps; curriculum files `A1`–`C2`; diagnostic roadmap `A0-A1` | Curriculum schema enum has no `A0`; coverage report lists A0 missing for all languages |
-| COSYmanuals | `A0` in README, folders `a1`–`c2`; curriculum schema `A1`–`C2` | Same gap |
-| COSYevents | `A0-A1`, `A1`…`C1` (no `C2`); vocabulary-export doc says `A1–C2` | Range value not in any enum |
+| COSYdata vocabulary / phrases / competency schema | enum `A1, A1, A2, B1, B2, C1, C2`; folder `a1` merges A1+A1 | EN a1 holds 266 `A1` and 1,374 `A1` entries in one folder |
+| COSYplatform | `A1` roadmaps; curriculum files `A1`–`C2`; diagnostic roadmap `A1` | Curriculum schema enum has no `A1`; coverage report lists A1 missing for all languages |
+| COSYmanuals | `A1` in README, folders `a1`–`c2`; curriculum schema `A1`–`C2` | Same gap |
+| COSYevents | `A1`, `A1`…`C1` (no `C2`); vocabulary-export doc says `A1–C2` | Range value not in any enum |
 
-**Recommendation:** keep `A0` as the repo code and declare `A0 = Pre-A1` (CEFR name) in one place. Add `A0` to both curriculum schemas. Allow ranges (`A0-A1`) only in events, as explicit `level_from` / `level_to`. Store plus levels in a separate `sublevel` field.
+**Recommendation:** keep `A1` as the repo code and declare `A1 = Pre-A1` (CEFR name) in one place. Add `A1` to both curriculum schemas. Allow ranges (`A1`) only in events, as explicit `level_from` / `level_to`. Store plus levels in a separate `sublevel` field.
 
 Minor data glitch: in EN vocabulary, 12 entries sit in a folder that doesn't match their `level` field (9 `B1` in `a2/`, 1 `B2` and 1 `A2` in `b1/`, 1 `B1` in `b2/`). Some may be deliberate (see `levels` array); worth a check.
 
@@ -48,7 +48,7 @@ Minor data glitch: in EN vocabulary, 12 entries sit in a folder that doesn't mat
 **Recommendation:** rename the master field to `use_domain`. Keep repo `domain` as is.
 
 ### 2.3 Themes: crosswalk
-COSYdata has 30 canonical themes (`shared/themes.json`, grouped into macro-domains SELF, HOME, DAILY_LIFE, FOOD, SOCIETY, WORLD, LEISURE, …), written for A0–A1. The live English data above A1 uses **251 distinct theme values** (e.g. politics 300, business 252, society 228, concepts 201, ethics 145), most outside the 30. Platform A1 has 22 modules; B1 has 10 thematic units.
+COSYdata has 30 canonical themes (`shared/themes.json`, grouped into macro-domains SELF, HOME, DAILY_LIFE, FOOD, SOCIETY, WORLD, LEISURE, …), written for A1. The live English data above A1 uses **251 distinct theme values** (e.g. politics 300, business 252, society 228, concepts 201, ethics 145), most outside the 30. Platform A1 has 22 modules; B1 has 10 thematic units.
 
 Several COSYdata themes are lexical or grammatical categories (`grammar`, `actions`, `descriptors`, `numbers`, `shapes`, `measurement`, `general`), not communicative topics. So the two systems are different axes. Keep both; add the master `theme_id` as a separate field.
 
@@ -87,7 +87,7 @@ Repo patterns are lowercase: vocabulary `<lang>:<slug>:<form>`; functional phras
 | Document | Claim |
 |---|---|
 | COSYdata README | Single source of truth for vocabulary |
-| COSYmanuals `CANON_SOURCE_OF_TRUTH.md` | COSYlanguages holds the sole writable vocabulary (A0–A1) and general-curriculum master; others are read-only mirrors |
+| COSYmanuals `CANON_SOURCE_OF_TRUTH.md` | COSYlanguages holds the sole writable vocabulary (A1) and general-curriculum master; others are read-only mirrors |
 | COSYplatform README / manuals README | Platform is the "canonical curriculum authority" |
 | COSYmanuals `CONTENT_ARCHITECTURE.md` | Manuals are "primary content authority" for manuals and grammar topics |
 | Your brief | COSYdata principal for data; manuals content drawn from platform |
@@ -102,7 +102,7 @@ Repo patterns are lowercase: vocabulary `<lang>:<slug>:<form>`; functional phras
 **What exists:** `vocabulary/<lang>/<level>/*.json` for all 14 languages; `functional-phrases/`; `schemas/` including `vocabulary`, `functional-phrase`, `lesson` and **`curriculum-competency`** schemas; `docs/theme-taxonomy.md`; `shared/themes.json`; and an empty `curriculum/en/` (only `.gitkeep`).
 
 **Vocabulary entries by language and level folder:**
-| Lang | A0–A1 | A2 | B1 | B2 | C1 | C2 | Total |
+| Lang | A1 | A2 | B1 | B2 | C1 | C2 | Total |
 |---|---|---|---|---|---|---|---|
 | en | 1,640 | 2,101 | 3,080 | 2,047 | 1,612 | 939 | 11,419 |
 | it | 1,108 | 743 | 384 | 9 | 21 | 14 | 2,279 |
@@ -119,7 +119,7 @@ The identical 9 / 21 / 14 counts at B2/C1/C2 in fr, it, ru, el look like a share
 **Fit with the master**
 | Master element | Status in COSYdata |
 |---|---|
-| Level field | Present (`A0`–`C2`), single plus optional `levels` array |
+| Level field | Present (`A1`–`C2`), single plus optional `levels` array |
 | Themes | Partly: 30 canonical, A1-oriented (see 2.3) |
 | Functions (master §5) | Missing. Phrases have `situation`, not `function` |
 | Can-do / descriptors | Missing; `curriculum-competency` schema is close but built for learning objectives (requires `stage`, `audience`) |
@@ -144,7 +144,7 @@ The identical 9 / 21 / 14 counts at B2/C1/C2 in fr, it, ru, el look like a share
 | el, it | A1 only |
 | cv | none |
 
-No language has an `A0` curriculum file, though `general-en-a0` and `grammar-en-a0` roadmaps exist.
+No language has an `A1` curriculum file, though `general-en-a1-foundations` and `grammar-en-a1-foundations` roadmaps exist.
 
 **Lesson counts (general track):**
 | | A1 | A2 | B1 | B2 | C1 | C2 |
@@ -162,12 +162,12 @@ Notes: the five A1 curricula of ba, br, hy, ka, tt are identical in shape (6 uni
 
 Wording styles differ ("I can…" vs "Can…"). 108 A1 lessons also carry per-skill fields (`speaking`, `listening`, `reading`, `writing`, `task`), which map well onto the master's skills.
 
-**Diagnostic:** the introductory roadmap plans six level diagnostics (A0-A1, A2, B1, B2, C1, C2); only B1 has a lesson file. The master's task bank (§7.5) can supply the rest.
+**Diagnostic:** the introductory roadmap plans six level diagnostics (A1, A2, B1, B2, C1, C2); only B1 has a lesson file. The master's task bank (§7.5) can supply the rest.
 
 **Schema:** lesson types are `vocab, grammar, gv, spoken, srev, exam, pronunciation, pron`. No field for descriptors, functions or themes.
 
 **Recommended actions**
-1. Add `A0` to the curriculum schema enum and create the missing A0 files.
+1. Add `A1` to the curriculum schema enum and create the missing A1 files.
 2. Add `descriptor_ids[]` to lessons; migrate existing `cando` text to descriptors (keep the text as a display string).
 3. Fill the five missing diagnostics from the master task bank.
 4. Decide whether the repeated scaffold curricula are placeholders; mark them `status: scaffold` if so.
@@ -182,7 +182,7 @@ Wording styles differ ("I can…" vs "Can…"). 108 A1 lessons also carry per-sk
 | none | 327 (51%) |
 | B1 | 195 |
 | C1 | 31 |
-| A0-A1 | 30 (all Basic Speaking Club) |
+| A1 | 30 (all Basic Speaking Club) |
 | B2 | 29 |
 | A2 | 25 |
 | A1 | 8 |
@@ -229,7 +229,7 @@ Other findings:
 ---
 
 ## 4. Changes to make in the CEFR master (v1.1)
-1. Add the level-code table with `A0 = Pre-A1` and the `sublevel` rule (2.1).
+1. Add the level-code table with `A1 = Pre-A1` and the `sublevel` rule (2.1).
 2. Rename `domain` → `use_domain` (2.2).
 3. Lowercase all IDs and scale codes (2.4).
 4. Add Appendix B: the theme crosswalk (2.3), plus the extended theme list for T16–T21.
@@ -241,9 +241,9 @@ Other findings:
 ---
 
 ## 5. Suggested order of work
-1. **Decisions:** home of the master; `A0` vs `PA1` naming; `use_domain` rename; one curriculum schema (sections 2.1, 2.2, 2.5).
+1. **Decisions:** home of the master; `A1` vs `PA1` naming; `use_domain` rename; one curriculum schema (sections 2.1, 2.2, 2.5).
 2. **COSYdata:** build `cefr/` and the descriptor schema; extend `themes.json`.
-3. **COSYplatform:** add `A0` to the schema, `descriptor_ids` to lessons, migrate `cando`.
+3. **COSYplatform:** add `A1` to the schema, `descriptor_ids` to lessons, migrate `cando`.
 4. **COSYevents:** level ranges and tags; fix the vocabulary export.
 5. **COSYmanuals:** toolkit into `assessment-tools`, descriptor links in checklists, regenerate the catalog.
 6. **Fill coverage gaps**, starting with the languages you teach most.

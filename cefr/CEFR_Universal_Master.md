@@ -1,4 +1,4 @@
-# CEFR Universal Master Reference (A0–A1 band to C2)
+# CEFR Universal Master Reference (A1 band to C2)
 
 **Version:** 1.1 · **Date:** 2026-09-30 · **Home:** `COSYplatform/cefr/` (canonical; all other repos use read-only mirrors) · **Scope:** language-neutral layer for all 14 project languages (English, French, Italian, Russian, Greek, German, Portuguese, Spanish, Tatar, Bashkir, Chuvash, Breton, Armenian, Georgian)
 
@@ -16,13 +16,13 @@
 | **[Gen]** | Pedagogical convention added by the project (task banks, decision rules, timings, topic lists). Not part of the CoE framework. |
 
 ### 0.2 Level codes
-**There is no separate A0 level.** A0 is the starter part of the combined **A0–A1** band. The CEFR levels stored in data are `A1` · `A2` · `B1` · `B2` · `C1` · `C2`.
+**There is no separate A1 level.** A1 is the starter part of the combined **A1** band. The CEFR levels stored in data are `A1` · `A2` · `B1` · `B2` · `C1` · `C2`.
 
 | Field | Values | Meaning |
 |---|---|---|
-| `level` | `A1`, `A2`, `B1`, `B2`, `C1`, `C2` | Canonical CEFR level. The A0–A1 band is stored as `A1`. |
-| `sublevel` | `null`, `start`, `p` | `start` = the A0 starter part of the A0–A1 band (alphabet, first words, rehearsed phrases; CEFR "Pre-A1"). `p` = plus level (`A2p`, `B1p`, `B2p`). |
-| `band` (display/folder name only) | `A0-A1` | Label for the combined band, e.g. the folder `a0_a1`. Never store it as a `level` value. |
+| `level` | `A1`, `A2`, `B1`, `B2`, `C1`, `C2` | Canonical CEFR level. The A1 band is stored as `A1`. |
+| `sublevel` | `null`, `start`, `p` | `start` = the A1 starter part of the A1 band (alphabet, first words, rehearsed phrases; CEFR "Pre-A1"). `p` = plus level (`A2p`, `B1p`, `B2p`). |
+| `band` (display/folder name only) | `A1` | Label for the combined band, e.g. the folder `a1`. Never store it as a `level` value. |
 
 In this file the starter descriptors use the code **`A1s`** (A1, `sublevel: start`). Descriptors coded `A1` describe the core A1 level. Plus levels: `A2p`, `B1p`, `B2p` (see 1.3).
 
@@ -42,7 +42,7 @@ Every descriptor has an implicit ID: **SCALE-LEVEL**, written **in lowercase in 
 ### 1.1 Groups and profiles
 | Group | Level | Nickname | One-line profile |
 |---|---|---|---|
-| Basic user | **A1s** | Starter (the A0 part of the A0–A1 band; CEFR "Pre-A1") | Recognises and produces a few words and rehearsed phrases; alphabet, sounds, gestures and pictures do the work. |
+| Basic user | **A1s** | Starter (the A1 part of the A1 band; CEFR "Pre-A1") | Recognises and produces a few words and rehearsed phrases; alphabet, sounds, gestures and pictures do the work. |
 | Basic user | **A1** | Breakthrough | Familiar words and formulae about self and immediate needs, slow clear speech, heavy reliance on the partner. |
 | Basic user | **A2** | Waystage | Routine exchanges, simple description of background and environment, short past and future references; cannot sustain conversation alone. |
 | Independent user | **B1** | Threshold | Copes independently with familiar and travel situations, narrates, gives brief reasons and opinions. |
@@ -785,7 +785,7 @@ The universal layer above is identical for all 14 languages. Each language needs
 ### 8.1 Coverage status (snapshot of the repos, 2026-09-30)
 | Language | Universal layer | Vocabulary entries (COSYdata) | General curriculum levels (COSYplatform) |
 |---|---|---|---|
-| English | full | 11,419 (A0–A1 to C2) | A1–C2 |
+| English | full | 11,419 (A1 to C2) | A1–C2 |
 | French | full | 1,881 | A1–C2 |
 | Russian | full | 1,721 | A1–C2 |
 | Italian | full | 2,279 | A1 |
@@ -839,7 +839,7 @@ The repos' existing `domain` (course track), `theme` (lexical field) and `sub_th
     "grammar_milestones": [], "exams": [], "requirements": []}
 }
 ```
-Rules: `level` never holds `A0` or `A0-A1`; starter content is `level: A1` + `sublevel: start`. Events may use `level_from` / `level_to`. `verified_date` is mandatory for anything that can change (exams, requirements, hours); hide unverified items on public sites.
+Rules: `level` never holds `A1` or `A1`; starter content is `level: A1` + `sublevel: start`. Events may use `level_from` / `level_to`. `verified_date` is mandatory for anything that can change (exams, requirements, hours); hide unverified items on public sites.
 
 ### 9.4 Versioning
 Version this file (`1.0`, `1.1` …). Every repo stores the version of the CEFR master it was tagged against, so re-tagging can be done when the master changes.

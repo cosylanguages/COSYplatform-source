@@ -1,0 +1,198 @@
+{
+  "id": "shop-online",
+  "title": "Shop online",
+  "level": "A1",
+  "language": "en",
+  "defaultDuration": 50,
+  "defaultMode": "all",
+  "objectives": [
+    "use e-commerce and online shopping vocabulary",
+    "understand delivery and order confirmations"
+  ],
+  "links": {
+    "vocabulary": [
+      "internet",
+      "order",
+      "website",
+      "delivery",
+      "buy"
+    ],
+    "grammar": [
+      {
+        "topic_id": "imperatives-online"
+      }
+    ],
+    "communication": [
+      {
+        "phrase_id": "en:general:shopping-basics:can-i-pay-by-card",
+        "manual_url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/shopping-basics.html"
+      }
+    ]
+  },
+  "slides": [
+    {
+      "id": "shop-online-slide-1",
+      "title": "Warm-up & Overview",
+      "stage": "warm-up",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Greet student and introduce lesson objectives for Shop online."
+        },
+        {
+          "type": "speech",
+          "content": "Welcome to today's lesson: Shop online! Today we will practice how to use e-commerce and online shopping vocabulary."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Lesson Objectives for Shop online:"
+        },
+        {
+          "type": "blockquote",
+          "content": "use e-commerce and online shopping vocabulary; understand delivery and order confirmations"
+        }
+      ]
+    },
+    {
+      "id": "shop-online-slide-2",
+      "title": "Vocabulary & Input",
+      "stage": "input",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Introduce target vocabulary and key language structures using concept check questions."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Review key terms and target language below:"
+        },
+        {
+          "type": "blockquote",
+          "content": "Key terms: internet, order, website, delivery, buy"
+        }
+      ]
+    },
+    {
+      "id": "shop-online-slide-3",
+      "title": "Controlled Practice",
+      "stage": "controlled-practice",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Check understanding through controlled choice exercise."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "What is the final step after placing an order online?"
+        },
+        {
+          "type": "test",
+          "options": [
+            "delivery",
+            "sleeping",
+            "cooking"
+          ],
+          "answers": [
+            "delivery"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shop-online-slide-4",
+      "title": "Reading & Listening Skills",
+      "stage": "reading-listening",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Develop reading comprehension and listening skills."
+        },
+        {
+          "type": "tapescript",
+          "title": "Listening Tapescript",
+          "content": "I buy my clothes online. The website is easy to use and delivery takes two days."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Read the short passage below (recycling introduced vocabulary):"
+        },
+        {
+          "type": "blockquote",
+          "content": "I like to shop online. I visit the website, choose my order, and wait for delivery."
+        },
+        {
+          "type": "instruction",
+          "content": "Listening Task: Listen to your teacher / audio prompt and answer the comprehension question."
+        }
+      ]
+    },
+    {
+      "id": "shop-online-slide-5",
+      "title": "Freer Speaking Practice",
+      "stage": "freer-practice",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Provide communicative speaking practice and personalized interaction."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Explain how you order items online on your favorite shopping websites."
+        }
+      ]
+    },
+    {
+      "id": "shop-online-slide-6",
+      "title": "Cool-down & Summary",
+      "stage": "cool-down",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Review key corrections and confirm homework task."
+        },
+        {
+          "type": "speech",
+          "content": "Great work today! Remember to review target words in your mobile app before our next class."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Lesson Summary & Feedback:"
+        },
+        {
+          "type": "blockquote",
+          "content": "Today you practiced: use e-commerce and online shopping vocabulary, understand delivery and order confirmations."
+        }
+      ]
+    }
+  ]
+}

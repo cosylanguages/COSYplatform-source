@@ -9,7 +9,7 @@ The content structure follows a hierarchical progression:
 $$\text{Levels} \longrightarrow \text{Course Types} \longrightarrow \text{Units} \longrightarrow \text{Lessons}$$
 
 1. **Language & Level (`iso` / `level`)**:
-   - Represents the target language code (e.g. `en`, `fr`, `ru`, `de`, `es`, `it`, `el`, `pt`, `br`, `ba`, `ka`, `hy`, `tt`) and the proficiency level according to CEFR framework (`A0`, `A1`, `A2`, `B1`, `B2`, `C1`, `C2`).
+   - Represents the target language code (e.g. `en`, `fr`, `ru`, `de`, `es`, `it`, `el`, `pt`, `br`, `ba`, `ka`, `hy`, `tt`) and the proficiency level according to CEFR framework (`A1`, `A1`, `A2`, `B1`, `B2`, `C1`, `C2`).
 
 2. **Course Types (`course_type`)**:
    - Categorizes curriculum track focus such as `general`, `spoken`, `grammar`, `travelling`, `professional`, `relocation`, `exam`, `phrasal-verbs`, `vocabulary`, or `introductory`.

@@ -25,7 +25,7 @@ npm run check:cefr
 
 ## CEFR rules
 - Valid `level` values stored in data are `A1`, `A2`, `B1`, `B2`, `C1`, and `C2`.
-- There is **NO** `A0` level. The A0–A1 band is stored as level `A1` with sublevel `"start"`.
+- There is **NO** `A1` level. The A1 band is stored as level `A1` with sublevel `"start"`.
 - Valid `sublevel` values are `null`, `"start"`, and `"p"`.
 - Descriptor IDs must be lowercase (e.g. `in-conv-b1`, `lis-ov-a1s`).
 - `cefr/data/*.json` is generated: edit `cefr/CEFR_Universal_Master.md`, then run `python3 scripts/build-cefr-json.py` and commit both.

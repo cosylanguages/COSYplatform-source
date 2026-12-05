@@ -1,0 +1,202 @@
+{
+  "id": "all-sorts-of-diets",
+  "title": "All sorts of diets",
+  "level": "A1",
+  "language": "en",
+  "defaultDuration": 50,
+  "defaultMode": "all",
+  "objectives": [
+    "use countable and uncountable grocery terms with a/an, some, any",
+    "discuss dietary choices"
+  ],
+  "links": {
+    "vocabulary": [
+      "bread",
+      "cheese",
+      "butter",
+      "meat",
+      "chicken",
+      "fish",
+      "fruit",
+      "vegetable"
+    ],
+    "grammar": [
+      {
+        "topic_id": "some-vs-any",
+        "manual_url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/grammar/a1/topics/some-vs-any.html"
+      }
+    ],
+    "communication": [
+      {
+        "phrase_id": "en:general:food-and-ordering:the-food-is-delicious",
+        "manual_url": "https://cosylanguages.github.io/COSYmanuals/manuals/en/communication/a1/topics/food-and-ordering.html"
+      }
+    ]
+  },
+  "slides": [
+    {
+      "id": "all-sorts-of-diets-slide-1",
+      "title": "Warm-up & Overview",
+      "stage": "warm-up",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Greet student and introduce lesson objectives for All sorts of diets."
+        },
+        {
+          "type": "speech",
+          "content": "Welcome to today's lesson: All sorts of diets! Today we will practice how to use countable and uncountable grocery terms with a/an, some, any."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Lesson Objectives for All sorts of diets:"
+        },
+        {
+          "type": "blockquote",
+          "content": "use countable and uncountable grocery terms with a/an, some, any; discuss dietary choices"
+        }
+      ]
+    },
+    {
+      "id": "all-sorts-of-diets-slide-2",
+      "title": "Vocabulary & Input",
+      "stage": "input",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Introduce target vocabulary and key language structures using concept check questions."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Review key terms and target language below:"
+        },
+        {
+          "type": "blockquote",
+          "content": "Key terms: bread, cheese, butter, meat, chicken, fish"
+        }
+      ]
+    },
+    {
+      "id": "all-sorts-of-diets-slide-3",
+      "title": "Controlled Practice",
+      "stage": "controlled-practice",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Check understanding through controlled choice exercise."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Which item is uncountable in English?"
+        },
+        {
+          "type": "test",
+          "options": [
+            "bread",
+            "apple",
+            "banana"
+          ],
+          "answers": [
+            "bread"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "all-sorts-of-diets-slide-4",
+      "title": "Reading & Listening Skills",
+      "stage": "reading-listening",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Develop reading comprehension and listening skills."
+        },
+        {
+          "type": "tapescript",
+          "title": "Listening Tapescript",
+          "content": "Do we have any milk? We have some bread and cheese, but we need fresh fruit."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Read the short passage below (recycling introduced vocabulary):"
+        },
+        {
+          "type": "blockquote",
+          "content": "On my diet, I eat fresh fruit and vegetables. I have some cheese and bread, but no meat."
+        },
+        {
+          "type": "instruction",
+          "content": "Listening Task: Listen to your teacher / audio prompt and answer the comprehension question."
+        }
+      ]
+    },
+    {
+      "id": "all-sorts-of-diets-slide-5",
+      "title": "Freer Speaking Practice",
+      "stage": "freer-practice",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Provide communicative speaking practice and personalized interaction."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Talk about your usual food shopping list and dietary habits."
+        }
+      ]
+    },
+    {
+      "id": "all-sorts-of-diets-slide-6",
+      "title": "Cool-down & Summary",
+      "stage": "cool-down",
+      "duration": 50,
+      "mode": "all",
+      "teacherNotes": [
+        {
+          "type": "instruction",
+          "title": "Stage aim",
+          "content": "Review key corrections and confirm homework task."
+        },
+        {
+          "type": "speech",
+          "content": "Great work today! Remember to review target words in your mobile app before our next class."
+        }
+      ],
+      "elements": [
+        {
+          "type": "instruction",
+          "content": "Lesson Summary & Feedback:"
+        },
+        {
+          "type": "blockquote",
+          "content": "Today you practiced: use countable and uncountable grocery terms with a/an, some, any, discuss dietary choices."
+        }
+      ]
+    }
+  ]
+}

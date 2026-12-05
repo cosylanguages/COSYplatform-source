@@ -6,7 +6,7 @@
   "defaultDuration": 50,
   "defaultMode": "all",
   "objectives": [
-    "Combiner toutes les règles de fondation A0-A1",
+    "Combiner toutes les règles de fondation A1",
     "Lire un texte court de manière autonome",
     "Valider la grille d'auto-évaluation A1"
   ],
@@ -36,7 +36,7 @@
         },
         {
           "type": "blockquote",
-          "content": "<strong>1. Définition :</strong> Synthèse pratique de l'ensemble des règles de décodage et de prononciation du niveau A0-A1."
+          "content": "<strong>1. Définition :</strong> Synthèse pratique de l'ensemble des règles de décodage et de prononciation du niveau A1."
         },
         {
           "type": "blockquote",
@@ -80,11 +80,11 @@
         },
         {
           "type": "blockquote",
-          "content": "<strong>12. Niveau CECRL :</strong> 🟢 A0-A1"
+          "content": "<strong>12. Niveau CECRL :</strong> 🟢 A1"
         },
         {
           "type": "blockquote",
-          "content": "<strong>13. Visuel associé :</strong> 🏆 Médaille de réussite du Niveau A0-A1 Fondations."
+          "content": "<strong>13. Visuel associé :</strong> 🏆 Médaille de réussite du Niveau A1 Fondations."
         },
         {
           "type": "blockquote",

@@ -77,7 +77,7 @@ def parse_session_html(raw_html, url):
     filename = url.split("/")[-1].replace(".html", "")
     level = "B1"
     level_rules = [
-        (r"-(starter|a0)$", "A0"),
+        (r"-(starter|a1)$", "A1"),
         (r"-(elementary|a1)$", "A1"),
         (r"-(pre-intermediate|a2)$", "A2"),
         (r"-(intermediate|b1)$", "B1"),
@@ -94,7 +94,7 @@ def parse_session_html(raw_html, url):
         meta_matches = re.findall(r'<div class="meta-item"[^>]*>(.*?)</div>', raw_html, re.DOTALL)
         for m in meta_matches:
             cm = clean_text(m)
-            if re.search(r"\b(starter|a0)\b", cm, re.I): level = "A0"; break
+            if re.search(r"\b(starter|a1)\b", cm, re.I): level = "A1"; break
             elif re.search(r"\b(elementary|a1)\b", cm, re.I): level = "A1"; break
             elif re.search(r"\b(pre-intermediate|a2)\b", cm, re.I): level = "A2"; break
             elif re.search(r"\b(upper-intermediate|b2)\b", cm, re.I): level = "B2"; break

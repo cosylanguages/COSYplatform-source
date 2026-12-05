@@ -6,7 +6,7 @@ This guide explains how lessons, curriculums, and teaching manuals are structure
 ---
 
 ## 1. Catalog Hierarchy & Lesson Types
-1. **Course Level**: (e.g., *General English A0-C1*, *Spoken English A1-C1*, *Business English*)
+1. **Course Level**: (e.g., *General English A1-C1*, *Spoken English A1-C1*, *Business English*)
 2. **Module / Unit**: Specific topical group (e.g., *Unit 1: Lifestyle & Relaxation*, *Unit 2: Work-Life Balance*)
 3. **Lesson Types**:
    - **Standard Lessons**: Flexible 50m, 80m, or 110m active teaching formats structured into **16 Live Cards** and **10 Homework Cards**.

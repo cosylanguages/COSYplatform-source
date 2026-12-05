@@ -1,0 +1,83 @@
+{
+  "id": "grammar-en-a1-foundations",
+  "title": "Grammar English A1 - Beginner",
+  "language": "en",
+  "level": "A1",
+  "totalLessons": 41,
+  "description": "Grammar-focused Beginner (A1) English program providing foundational grammar practice integrated with communicative speaking production, covering to be, possessives, Present Simple, Present Continuous, Past Simple, modal can, comparatives/superlatives, and future forms.",
+  "type": "grammar",
+  "modules": [
+    {
+      "id": "to-be-possessives-have-got",
+      "title": "To Be, Pronouns & Have Got",
+      "lessons": [
+        "ge-a1-pronouns-to-be-positive",
+        "ge-a1-to-be-negative-forms",
+        "ge-a1-to-be-questions-short-answers",
+        "ge-a1-article-a-an-with-jobs",
+        "ge-a1-possessive-adjectives",
+        "have-got-a1",
+        "ge-a1-numbers-1-12",
+        "ge-a1-plural-nouns"
+      ]
+    },
+    {
+      "id": "present-simple-imperatives-adverbs",
+      "title": "Present Simple, Imperatives & Adverbs",
+      "lessons": [
+        "ge-a1-present-simple-positive",
+        "ge-a1-present-simple-negative",
+        "ge-a1-present-simple-questions-answers",
+        "ge-a1-imperative",
+        "ge-a1-objective-pronouns",
+        "ge-a1-word-order",
+        "ge-a1-adverbs-of-frequency",
+        "ge-a1-determiners-this-that-these-those"
+      ]
+    },
+    {
+      "id": "there-is-are-continuous-likes",
+      "title": "There Is/Are, Present Continuous & Preferences",
+      "lessons": [
+        "prepositions-of-place-a1",
+        "ge-a1-there-is-there-are",
+        "ge-a1-numbers-cardinal-large",
+        "ge-a1-ordinal-numbers",
+        "ge-a1-possessive-s",
+        "present-continuous-a1",
+        "present-simple-vs-present-continuous-a1",
+        "ge-a1-would-like-to-verb",
+        "ge-a1-like-love-hate-ving",
+        "ge-a1-would-like-vs-like"
+      ]
+    },
+    {
+      "id": "nouns-articles-past-simple",
+      "title": "Nouns, Articles, Past Simple & Modals",
+      "lessons": [
+        "prepositions-of-time-a1",
+        "uncountable-nouns-a1",
+        "ge-a1-some-any-no",
+        "articles-a-the-a1",
+        "ge-a1-to-be-past-forms",
+        "ge-a1-past-simple-regular-verbs",
+        "ge-a1-past-simple-irregular-verbs",
+        "ge-a1-can-for-abilities",
+        "ge-a1-linkers-and-but-or"
+      ]
+    },
+    {
+      "id": "degrees-future-mixed-tenses",
+      "title": "Comparison, Future Forms & Mixed Tenses Review",
+      "lessons": [
+        "ge-a1-comparative-degree",
+        "ge-a1-superlative-degree",
+        "degrees-of-comparison-a1",
+        "future-simple-a1",
+        "to-be-going-to-a1",
+        "ge-a1-present-perfect-basics",
+        "mixed-tenses-a1-review"
+      ]
+    }
+  ]
+}

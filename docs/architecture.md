@@ -18,7 +18,7 @@ Platform access control is managed via URL parameters (e.g. `?key=unique-token`)
 - **When to Use**: Ideal for individual student enrollments, targeted trial keys, or master teacher keys requiring explicit static boundaries or full unrestricted access (`"*"`).
 
 ### 2. Segment Filter Grants (`"filter": { ... }`)
-- **Structure**: A key-value filter object scoping access by language, CEFR level, or course track (e.g., `{ "language": "en", "level": ["a0", "a1"] }`).
+- **Structure**: A key-value filter object scoping access by language, CEFR level, or course track (e.g., `{ "language": "en", "level": ["a1", "a1"] }`).
 - **Resolution**: Evaluated dynamically at load time against the platform course manifest (`CosyAccessGrants.FULL_MANIFEST`).
 - **When to Use**: Perfect for shared department keys (e.g., all English teachers) or student study cohorts. When new curriculums or roadmaps matching the filter criteria are added to the platform, holders of segment filter grants automatically gain entitlement without needing manual updates to `data/access-grants.json`.
 

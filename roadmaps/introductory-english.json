@@ -5,9 +5,9 @@
   "sequence": [
     {
       "lessonNumber": 1,
-      "id": "introductory-a0-a1",
-      "level": "A0-A1",
-      "title": "Introductory Lesson: Beginner / Elementary (A0-A1)",
+      "id": "introductory-a1",
+      "level": "A1",
+      "title": "Introductory Lesson: Beginner / Elementary (A1)",
       "duration": 50,
       "status": "planned"
     },

@@ -46,7 +46,7 @@ Les réponses élève sont enregistrées dans `localStorage` ([student.html](../
 - `docs/architecture.md` et `docs/known-limitations.md` décrivent un ancien accès par `data/access-grants.json` et `shared/js/access-grants.js`; ces fichiers n’existent pas et l’application utilise Supabase Auth/RLS.
 - `AUDIT.md` et `LINK_AUDIT_REPORT.md` annoncent 30 roadmaps, 494 leçons résolues et un manifeste de 175 cours / 120 actifs. L’état courant est 36, 495 et 182 / 11.
 - Le README annonce 30 manifests et plusieurs niveaux actifs qui ne sont pas actifs dans le manifeste courant.
-- `docs/CONTENT_MODEL.md` présente A0 comme un niveau CEFR alors que la règle canonique du dépôt indique qu’A0 n’est pas une valeur de données.
+- `docs/CONTENT_MODEL.md` présente A1 comme un niveau CEFR alors que la règle canonique du dépôt indique qu’A1 n’est pas une valeur de données.
 
 ### P3 — Entretien, doublons et vulnérabilité de développement
 

@@ -1,0 +1,150 @@
+{
+  "id": "general-en-a1-foundations",
+  "title": "General English A1 - Beginner",
+  "language": "en",
+  "level": "A1",
+  "totalLessons": 45,
+  "description": "Comprehensive Beginner (A1) English program covering foundational course orientation, pronunciation, grammar, vocabulary, 4 sections, 8 units, progress tests, midterm/final exams, and final feedback.",
+  "introductory": [
+    {
+      "id": "ge-a1-more-about-the-course",
+      "title": "More about the course"
+    },
+    {
+      "id": "ge-a1-pronunciation-topics",
+      "title": "Pronunciation topics"
+    },
+    {
+      "id": "ge-a1-grammar-topics",
+      "title": "Grammar topics"
+    },
+    {
+      "id": "ge-a1-vocabulary-topics",
+      "title": "Vocabulary topics"
+    }
+  ],
+  "sections": [
+    {
+      "sectionNumber": 1,
+      "title": "Section 1",
+      "units": [
+        {
+          "unitNumber": 1,
+          "title": "Unit 1. Hello there!",
+          "lessons": [
+            "hello-friend",
+            "pronouns-plus-to-be",
+            "young-and-beautiful",
+            "time-to-show-off"
+          ]
+        },
+        {
+          "unitNumber": 2,
+          "title": "Unit 2. Big happy family",
+          "lessons": [
+            "its-my-family",
+            "how-do-you-feel-today",
+            "my-little-friend",
+            "i-know-you"
+          ]
+        }
+      ],
+      "assessments": [
+        "ge-a1-progress-test-1"
+      ]
+    },
+    {
+      "sectionNumber": 2,
+      "title": "Section 2",
+      "units": [
+        {
+          "unitNumber": 3,
+          "title": "Unit 3. What is it?",
+          "lessons": [
+            "where-is-my-phone-again",
+            "whats-in-your-bag",
+            "what-do-you-use-every-day",
+            "pack-up"
+          ]
+        },
+        {
+          "unitNumber": 4,
+          "title": "Unit 4. Daily routine",
+          "lessons": [
+            "my-daily-routine",
+            "who-does-it",
+            "a-man-of-100-faces",
+            "temperament-matters"
+          ]
+        }
+      ],
+      "assessments": [
+        "ge-a1-progress-test-2",
+        "ge-a1-midterm-exam"
+      ]
+    },
+    {
+      "sectionNumber": 3,
+      "title": "Section 3",
+      "units": [
+        {
+          "unitNumber": 5,
+          "title": "Unit 5. Free time",
+          "lessons": [
+            "whats-the-weather-like-today",
+            "perfect-hobby",
+            "holidays-are-coming",
+            "top-presents"
+          ]
+        },
+        {
+          "unitNumber": 6,
+          "title": "Unit 6. Home sweet home",
+          "lessons": [
+            "we-need-a-flat",
+            "furnish-it",
+            "housewarming-party",
+            "difficulties-of-house-move"
+          ]
+        }
+      ],
+      "assessments": [
+        "ge-a1-progress-test-3"
+      ]
+    },
+    {
+      "sectionNumber": 4,
+      "title": "Section 4",
+      "units": [
+        {
+          "unitNumber": 7,
+          "title": "Unit 7. Shopping",
+          "lessons": [
+            "all-sorts-of-diets",
+            "try-this-shirt",
+            "shopping-day",
+            "shop-online"
+          ]
+        },
+        {
+          "unitNumber": 8,
+          "title": "Unit 8. People around you",
+          "lessons": [
+            "live-long",
+            "remarkable-people",
+            "how-i-met-my-friend",
+            "what-a-record"
+          ]
+        }
+      ],
+      "assessments": [
+        "ge-a1-progress-test-4",
+        "ge-a1-final-exam-prep",
+        "final-exam-prep-mixed",
+        "ge-a1-final-exam",
+        "final-exam-mixed",
+        "ge-a1-final-feedback"
+      ]
+    }
+  ]
+}
